@@ -119,6 +119,51 @@
   "lat": 19.4068316,
   "lng": -99.1687091
  },
+ "auditorio de la utopia la heroica": {
+  "query": "Auditorio de la Utopía la Heroica",
+  "looked_up_at": "2026-11-30T14:27:13+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ5SuiOgD50YURpvC-06RAts8",
+  "name": "UTOPIA La Heróica",
+  "address": "Av. Ing. Eduardo Molina S/N, 20 de Noviembre, Venustiano Carranza, 15260 Ciudad de México, CDMX",
+  "primary_type": "playground",
+  "rating": 4.1,
+  "reviews": 101,
+  "maps_url": "https://maps.google.com/?cid=14967221488283742374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.444577799999998,
+  "lng": -99.1126948
+ },
+ "auditorio de la utopia mixiuhca": {
+  "query": "Auditorio de la Utopía Mixiuhca",
+  "looked_up_at": "2026-11-30T14:27:13+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJNT5SBwD90YURxUI_jYH5A7o",
+  "name": "UTOPÍA Mixiuhca",
+  "address": "Viad. Río de la Piedad 6, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX",
+  "primary_type": "community_center",
+  "rating": 4.2,
+  "reviews": 647,
+  "maps_url": "https://maps.google.com/?cid=13403831250800558789&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4069175,
+  "lng": -99.08839929999999
+ },
+ "auditorio del manantial de cuidados vicente guerrero": {
+  "query": "Auditorio del Manantial de Cuidados Vicente Guerrero",
+  "looked_up_at": "2026-11-30T14:27:10+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJzXEln1P90YURR53hSVNk-00",
+  "name": "Manantial de Cuidados Vicente Guerrero (Centro Social y Administración)",
+  "address": "Campaña del Ébano 95, U.H. Vicente Guerrero, Iztapalapa, 09200 Ciudad de México, CDMX",
+  "primary_type": "association_or_organization",
+  "rating": 4.3,
+  "reviews": 49,
+  "maps_url": "https://maps.google.com/?cid=5619195268959411527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3561117,
+  "lng": -99.0539344
+ },
  "auditorio muac": {
   "query": "Auditorio MUAC",
   "looked_up_at": "2026-11-10T19:53:03+00:00",
@@ -284,6 +329,21 @@
   "lat": 19.3532869,
   "lng": -99.1896326
  },
+ "casa de la cultura del bosque de tlalpan": {
+  "query": "Casa de la Cultura del Bosque de Tlalpan",
+  "looked_up_at": "2026-11-30T14:27:12+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJH3mhZNb_zYUR7qOdXK-3PHs",
+  "name": "Casa de la Cultura de Tlalpan",
+  "address": "Camino Sta. Teresa S/N, Parque Nacional Bosque del Pedregal, Tlalpan, 14010 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.5,
+  "reviews": 1531,
+  "maps_url": "https://maps.google.com/?cid=8880174529068770286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.296177699999998,
+  "lng": -99.1921117
+ },
  "casa de tabasco en mexico carlos pellicer": {
   "query": "Casa de Tabasco en México “Carlos Pellicer”",
   "looked_up_at": "2026-11-03T22:33:19+00:00",
@@ -389,6 +449,36 @@
   "lat": 19.4047575,
   "lng": -99.1732052
  },
+ "catedral metropolitana": {
+  "query": "Catedral Metropolitana",
+  "looked_up_at": "2026-11-30T14:27:14+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ4a8nxjL50YURJ19RJ_A9T5E",
+  "name": "Catedral Metropolitana de la Ciudad de México",
+  "address": "Pl. de la Constitución S/N, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06000 Ciudad de México, CDMX",
+  "primary_type": "church",
+  "rating": 4.8,
+  "reviews": 24560,
+  "maps_url": "https://maps.google.com/?cid=10470655760320782119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4343942,
+  "lng": -99.13308239999999
+ },
+ "ccu, sala jose revueltas": {
+  "query": "CCU, Sala José Revueltas",
+  "looked_up_at": "2026-11-30T14:27:09+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJuY_1RQsAzoURZxj6O6WPzrU",
+  "name": "Unidad de Cines: José Revueltas, Julio Bracho y Carlos Monsiváis",
+  "address": "Av. Insurgentes Sur 3000, C.U., Coyoacán, 04000 Ciudad de México, CDMX",
+  "primary_type": "movie_theater",
+  "rating": 4.7,
+  "reviews": 652,
+  "maps_url": "https://maps.google.com/?cid=13100566305905973351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.313730200000002,
+  "lng": -99.18536379999999
+ },
  "ccu, sala julio bracho": {
   "query": "CCU, Sala Julio Bracho",
   "looked_up_at": "2026-11-23T13:41:50+00:00",
@@ -403,6 +493,21 @@
   "maps_url": "https://maps.google.com/?cid=13100566305905973351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.313730200000002,
   "lng": -99.18536379999999
+ },
+ "ccu, sala miguel covarrubias": {
+  "query": "CCU, Sala Miguel Covarrubias",
+  "looked_up_at": "2026-11-30T14:27:08+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJQVDtTgsAzoURzWSzIV-P5YQ",
+  "name": "Sala Miguel Covarrubias",
+  "address": "Av. Insurgentes Sur, Centro, Coyoacán, 04510 Ciudad de México, CDMX",
+  "primary_type": "sports_school",
+  "rating": 4.8,
+  "reviews": 593,
+  "maps_url": "https://maps.google.com/?cid=9576217821423297741&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3134269,
+  "lng": -99.18527979999999
  },
  "ccu, sala nezahualcoyotl": {
   "query": "CCU, Sala Nezahualcóyotl",
@@ -509,6 +614,21 @@
   "lat": 19.4336059,
   "lng": -99.1407839
  },
+ "centro cultural helenico": {
+  "query": "Centro Cultural Helénico",
+  "looked_up_at": "2026-11-30T14:27:08+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ7WEEHvb_0YURI3nR9DC2x_g",
+  "name": "Centro Cultural Helénico",
+  "address": "Av. Revolución 1500, Guadalupe Inn, Álvaro Obregón, 01020 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.7,
+  "reviews": 7424,
+  "maps_url": "https://maps.google.com/?cid=17926497163153602851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.352906,
+  "lng": -99.189635
+ },
  "centro cultural helenico - teatro helenico": {
   "query": "Centro Cultural Helénico - Teatro Helénico",
   "looked_up_at": "2026-11-10T19:52:59+00:00",
@@ -569,6 +689,21 @@
   "lat": 19.302957,
   "lng": -99.1785956
  },
+ "centro cultural universitario tlatelolco": {
+  "query": "Centro Cultural Universitario Tlatelolco",
+  "looked_up_at": "2026-11-30T14:27:11+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJW4iMiST50YURCfHJBjK_4tE",
+  "name": "Centro Cultural Universitario Tlatelolco",
+  "address": "Av. Ricardo Flores Magón 1, Tlatelolco, Cuauhtémoc, 06900 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.6,
+  "reviews": 6689,
+  "maps_url": "https://maps.google.com/?cid=15123860720246714633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.450115699999998,
+  "lng": -99.13729409999999
+ },
  "centro cultural universitario y museo experimental el eco": {
   "query": "Centro Cultural Universitario y Museo Experimental El Eco",
   "looked_up_at": "2026-11-19T01:36:34+00:00",
@@ -628,6 +763,21 @@
   "maps_url": "https://maps.google.com/?cid=14077606852917642879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.3356919,
   "lng": -99.18202559999999
+ },
+ "cetis 10": {
+  "query": "Cetis 10",
+  "looked_up_at": "2026-11-30T14:27:10+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJA2zNmF4A0oURYjhOHLsz7Ik",
+  "name": "CETIS 10",
+  "address": "Tiziano 223, Alfonso XIII, Álvaro Obregón, 01460 Ciudad de México, CDMX",
+  "primary_type": "educational_institution",
+  "rating": 4,
+  "reviews": 236,
+  "maps_url": "https://maps.google.com/?cid=9938375356426631266&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3755448,
+  "lng": -99.19958079999999
  },
  "chinampas de xochimilco": {
   "query": "Chinampas de Xochimilco",
@@ -794,6 +944,66 @@
   "lat": 19.435655399999998,
   "lng": -99.1309261
  },
+ "colegio de san ildefonso, acceso de cafeteria": {
+  "query": "Colegio de San Ildefonso, Acceso de cafetería",
+  "looked_up_at": "2026-11-30T14:27:10+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJL7EfCzP50YURNvzmA7gabIU",
+  "name": "Colegio de San Ildefonso",
+  "address": "Justo Sierra 16, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06020 Ciudad de México, CDMX",
+  "primary_type": "museum",
+  "rating": 4.7,
+  "reviews": 14690,
+  "maps_url": "https://maps.google.com/?cid=9614088682170940470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.435655399999998,
+  "lng": -99.1309261
+ },
+ "colegio de san ildefonso, punto de encuentro": {
+  "query": "Colegio de San Ildefonso, Punto de encuentro",
+  "looked_up_at": "2026-11-30T14:27:07+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJL7EfCzP50YURNvzmA7gabIU",
+  "name": "Colegio de San Ildefonso",
+  "address": "Justo Sierra 16, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06020 Ciudad de México, CDMX",
+  "primary_type": "museum",
+  "rating": 4.7,
+  "reviews": 14690,
+  "maps_url": "https://maps.google.com/?cid=9614088682170940470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.435655399999998,
+  "lng": -99.1309261
+ },
+ "colegio de san ildefonso, sala 10": {
+  "query": "Colegio de San Ildefonso, Sala 10",
+  "looked_up_at": "2026-11-30T14:27:07+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJL7EfCzP50YURNvzmA7gabIU",
+  "name": "Colegio de San Ildefonso",
+  "address": "Justo Sierra 16, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06020 Ciudad de México, CDMX",
+  "primary_type": "museum",
+  "rating": 4.7,
+  "reviews": 14690,
+  "maps_url": "https://maps.google.com/?cid=9614088682170940470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.435655399999998,
+  "lng": -99.1309261
+ },
+ "colegio de san ildefonso, sala 11": {
+  "query": "Colegio de San Ildefonso, Sala 11",
+  "looked_up_at": "2026-11-30T14:27:07+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJL7EfCzP50YURNvzmA7gabIU",
+  "name": "Colegio de San Ildefonso",
+  "address": "Justo Sierra 16, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06020 Ciudad de México, CDMX",
+  "primary_type": "museum",
+  "rating": 4.7,
+  "reviews": 14690,
+  "maps_url": "https://maps.google.com/?cid=9614088682170940470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.435655399999998,
+  "lng": -99.1309261
+ },
  "colegio de san ildefonso, sala jose clemente orozco": {
   "query": "Colegio de San Ildefonso, Sala José Clemente Orozco",
   "looked_up_at": "2026-11-10T19:53:00+00:00",
@@ -883,6 +1093,21 @@
   "maps_url": "https://maps.google.com/?cid=3956850909224153812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.2868829,
   "lng": -99.1021725
+ },
+ "estadio ciudad de los deportes": {
+  "query": "Estadio Ciudad de los Deportes",
+  "looked_up_at": "2026-11-30T14:27:12+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJu_WbZ53_0YURJKUxXtIlvOk",
+  "name": "Estadio Ciudad de los Deportes",
+  "address": "C. Indiana 255, Cd. de los Deportes, Benito Juárez, 03710 Ciudad de México, CDMX",
+  "primary_type": "stadium",
+  "rating": 4.3,
+  "reviews": 22479,
+  "maps_url": "https://maps.google.com/?cid=16842378291912484132&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.383551,
+  "lng": -99.17775879999999
  },
  "estadio fray nano": {
   "query": "Estadio Fray Nano",
@@ -1199,6 +1424,21 @@
   "lat": 19.3463058,
   "lng": -99.18919369999999
  },
+ "foro lenin": {
+  "query": "Foro Lenin",
+  "looked_up_at": "2026-11-30T14:27:09+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJHUHIuTr_0YURrN5ZNiozYTc",
+  "name": "Foro Lenín",
+  "address": "Mérida 98, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX",
+  "primary_type": "performing_arts_theater",
+  "rating": 4.4,
+  "reviews": 2878,
+  "maps_url": "https://maps.google.com/?cid=3990527001220472492&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4194538,
+  "lng": -99.15736559999999
+ },
  "foro polanco": {
   "query": "Foro Polanco",
   "looked_up_at": "2026-11-10T19:53:06+00:00",
@@ -1484,6 +1724,21 @@
   "lat": 19.438164099999998,
   "lng": -99.14297189999999
  },
+ "la teatreria": {
+  "query": "La Teatrería",
+  "looked_up_at": "2026-11-30T14:27:10+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ545fijr_0YUREB-Qgmhjg2s",
+  "name": "La Teatrería",
+  "address": "Tabasco 152, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX",
+  "primary_type": "performing_arts_theater",
+  "rating": 4.5,
+  "reviews": 2768,
+  "maps_url": "https://maps.google.com/?cid=7747145084525616912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.419166699999998,
+  "lng": -99.1594444
+ },
  "la titeria": {
   "query": "La Titería",
   "looked_up_at": "2026-11-16T12:06:31+00:00",
@@ -1574,6 +1829,21 @@
   "lat": 19.4138241,
   "lng": -99.16209119999999
  },
+ "mambo costa rica": {
+  "query": "Mambo Costa Rica",
+  "looked_up_at": "2026-11-30T14:27:12+00:00",
+  "status": 200,
+  "matched": false,
+  "place_id": "ChIJg1licnL_0YURFBSi5ESL1Xk",
+  "name": "Mambocafé Insurgentes",
+  "address": "Av. Insurgentes Centro 644, Col del Valle Centro, Benito Juárez, 03100 Ciudad de México, CDMX",
+  "primary_type": null,
+  "rating": 3.7,
+  "reviews": 2824,
+  "maps_url": "https://maps.google.com/?cid=8779076176638514196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3954354,
+  "lng": -99.17166150000001
+ },
  "muac": {
   "query": "MUAC",
   "looked_up_at": "2026-11-10T19:52:59+00:00",
@@ -1648,6 +1918,21 @@
   "maps_url": "https://maps.google.com/?cid=14904480779480842792&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.4349858,
   "lng": -99.1321411
+ },
+ "museo de arte de la secretaria de hacienda y credito publico": {
+  "query": "Museo de Arte de la Secretaría de Hacienda y Crédito Público",
+  "looked_up_at": "2026-11-30T14:27:07+00:00",
+  "status": 200,
+  "matched": false,
+  "place_id": "ChIJRWueLTP50YURlCgtSyiZm14",
+  "name": "Museo de la SHCP (Antiguo Palacio del Arzobispado)",
+  "address": "Moneda 4, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06060 Centro, CDMX",
+  "primary_type": "art_museum",
+  "rating": 4.6,
+  "reviews": 1125,
+  "maps_url": "https://maps.google.com/?cid=6817210859294369940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4335998,
+  "lng": -99.1312823
  },
  "museo de arte popular": {
   "query": "Museo de Arte Popular",
@@ -1844,6 +2129,21 @@
   "lat": 19.3498469,
   "lng": -99.1606851
  },
+ "museo nacional de la estampa": {
+  "query": "Museo Nacional de la Estampa",
+  "looked_up_at": "2026-11-30T14:27:06+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJHR9WD-EBzoURC4jBlCSCY6o",
+  "name": "Museo Nacional de la Estampa",
+  "address": "Av. Hidalgo 39, Centro Histórico de la Cdad. de México, Guerrero, Cuauhtémoc, 06050 Ciudad de México, CDMX",
+  "primary_type": "museum",
+  "rating": 4.6,
+  "reviews": 1000,
+  "maps_url": "https://maps.google.com/?cid=12277800102768248843&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4369099,
+  "lng": -99.1427916
+ },
  "museo panteon de san fernando": {
   "query": "Museo Panteón de San Fernando",
   "looked_up_at": "2026-11-10T19:53:05+00:00",
@@ -1904,6 +2204,21 @@
   "lat": 19.3147846,
   "lng": -99.1854369
  },
+ "museo universitario de arte contemporaneo": {
+  "query": "Museo Universitario de Arte Contemporáneo",
+  "looked_up_at": "2026-11-30T14:27:06+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJvUeFagsAzoURBMV2ubEDduI",
+  "name": "Museo Universitario Arte Contemporáneo (MUAC)",
+  "address": "Av. Insurgentes Sur 3000, C.U., Coyoacán, 04510 Ciudad de México, CDMX",
+  "primary_type": "art_museum",
+  "rating": 4.7,
+  "reviews": 16651,
+  "maps_url": "https://maps.google.com/?cid=16318234361679234308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3147846,
+  "lng": -99.1854369
+ },
  "museo universitario del chopo, cafeteria": {
   "query": "Museo Universitario del Chopo, Cafetería",
   "looked_up_at": "2026-11-03T22:33:18+00:00",
@@ -1930,6 +2245,21 @@
   "primary_type": "museum",
   "rating": 4.5,
   "reviews": 5707,
+  "maps_url": "https://maps.google.com/?cid=11433448697409856819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4419932,
+  "lng": -99.15671789999999
+ },
+ "museo universitario del chopo, jardines del museo": {
+  "query": "Museo Universitario del Chopo, Jardines del Museo",
+  "looked_up_at": "2026-11-30T14:27:11+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJWbZn1c_40YURM2XEZgPFq54",
+  "name": "Museo Universitario del Chopo",
+  "address": "C. Dr. Enrique González Martínez 10, Sta María la Ribera, Cuauhtémoc, 06400 Ciudad de México, CDMX",
+  "primary_type": "museum",
+  "rating": 4.5,
+  "reviews": 5713,
   "maps_url": "https://maps.google.com/?cid=11433448697409856819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.4419932,
   "lng": -99.15671789999999
@@ -2084,6 +2414,21 @@
   "lat": 19.4117008,
   "lng": -99.19502159999999
  },
+ "parque de cultura urbana": {
+  "query": "Parque de Cultura Urbana",
+  "looked_up_at": "2026-11-30T14:27:12+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJRX8pFgUB0oURGRW7H5Majp0",
+  "name": "Parque de Cultura Urbana (PARCUR) Chapultepec",
+  "address": "Av. Ignacio Zaragoza 224, Bosque de Chapultepec III Secc, Miguel Hidalgo, 11100 Ciudad de México, CDMX",
+  "primary_type": "skateboard_park",
+  "rating": 4.6,
+  "reviews": 467,
+  "maps_url": "https://maps.google.com/?cid=11353040929842468121&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3994197,
+  "lng": -99.2193374
+ },
  "parque la mexicana": {
   "query": "Parque La Mexicana",
   "looked_up_at": "2026-11-19T01:36:36+00:00",
@@ -2128,6 +2473,21 @@
   "maps_url": "https://maps.google.com/?cid=9450586580331679300&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.493055599999998,
   "lng": -99.24083329999999
+ },
+ "parroquia de nuestra senora de guadalupe": {
+  "query": "Parroquia de Nuestra Señora de Guadalupe",
+  "looked_up_at": "2026-11-30T14:27:13+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJRQ8EXMj40YUR1IhM5wAJgok",
+  "name": "Parroquia de Nuestra Señora de Guadalupe",
+  "address": "Joaquin Garcia Icazbalceta 96, San Rafael, Cuauhtémoc, 06470 Ciudad de México, CDMX",
+  "primary_type": "church",
+  "rating": 4.6,
+  "reviews": 384,
+  "maps_url": "https://maps.google.com/?cid=9908492029653715156&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4416366,
+  "lng": -99.16544209999999
  },
  "paseo de la reforma": {
   "query": "Paseo de la Reforma",
@@ -2218,6 +2578,21 @@
   "maps_url": "https://maps.google.com/?cid=12811079382263622705&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.4333502,
   "lng": -99.1333215
+ },
+ "plaza publica de san salvador cuauhtenco": {
+  "query": "Plaza pública de San Salvador Cuauhtenco",
+  "looked_up_at": "2026-11-30T14:27:08+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJNUHmxRQFzoURlzJxafPsE_c",
+  "name": "PLAZA PUBLICA",
+  "address": "Secc III, Milpa Alta, 12300 San Salvador Cuauhtenco, CDMX",
+  "primary_type": "playground",
+  "rating": 3.8,
+  "reviews": 30,
+  "maps_url": "https://maps.google.com/?cid=17803834282115936919&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.1921133,
+  "lng": -99.09004230000001
  },
  "polyforum siqueiros": {
   "query": "Polyforum Siqueiros",
@@ -2354,6 +2729,21 @@
   "lat": 19.313730200000002,
   "lng": -99.18536379999999
  },
+ "sala nezahualcoyotl": {
+  "query": "Sala Nezahualcóyotl",
+  "looked_up_at": "2026-11-30T14:27:09+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ87DcQgsAzoURRsZT4nszLTM",
+  "name": "Sala Nezahualcóyotl",
+  "address": "Av. Insurgentes Sur 3000, C.U., Coyoacán, 04510 Ciudad de México, CDMX",
+  "primary_type": "concert_hall",
+  "rating": 4.9,
+  "reviews": 13845,
+  "maps_url": "https://maps.google.com/?cid=3687660277057439302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3142742,
+  "lng": -99.1844935
+ },
  "sala nezahualcoyotl, ccu": {
   "query": "Sala Nezahualcóyotl, CCU",
   "looked_up_at": "2026-11-10T19:53:01+00:00",
@@ -2368,6 +2758,21 @@
   "maps_url": "https://maps.google.com/?cid=3687660277057439302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.3142742,
   "lng": -99.1844935
+ },
+ "sala silvestre revueltas": {
+  "query": "Sala Silvestre Revueltas",
+  "looked_up_at": "2026-11-30T14:27:11+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJaTwi4G8AzoURWSAgLntbk2c",
+  "name": "Sala Silvestre Revueltas",
+  "address": "Periferico Sur 5141, Isidro Fabela, Tlalpan, 14030 Ciudad de México, CDMX",
+  "primary_type": "concert_hall",
+  "rating": 4.8,
+  "reviews": 337,
+  "maps_url": "https://maps.google.com/?cid=7463409592096006233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3027932,
+  "lng": -99.17865739999999
  },
  "sala silvestre revueltas, centro cultural ollin yoliztli": {
   "query": "Sala Silvestre Revueltas, Centro Cultural Ollin Yoliztli",
@@ -2399,6 +2804,21 @@
   "lat": 19.2883522,
   "lng": -99.1671018
  },
+ "salon lux, deportivo de los electricista": {
+  "query": "Salón LUX, Deportivo de los Electricista",
+  "looked_up_at": "2026-11-30T14:27:11+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ54i4K70BzoURdHHNpdglrMA",
+  "name": "Deportivo Del Sindicato De Los Electricistas",
+  "address": "Calz. del Hueso 380, Coapa, Girasoles III, Coyoacán, 04920 Ciudad de México, CDMX",
+  "primary_type": "sports_complex",
+  "rating": 4.3,
+  "reviews": 4352,
+  "maps_url": "https://maps.google.com/?cid=13883513363701264756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.305746499999998,
+  "lng": -99.1282815
+ },
  "salon obregon": {
   "query": "Salón Obregón",
   "looked_up_at": "2026-11-03T22:33:23+00:00",
@@ -2413,6 +2833,21 @@
   "maps_url": "https://maps.google.com/?cid=17355717758821685944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.4168913,
   "lng": -99.16834109999999
+ },
+ "santa montana": {
+  "query": "Santa Montaña",
+  "looked_up_at": "2026-11-30T14:27:08+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJE_GtPUD_zYURaVgUZfwEwLc",
+  "name": "Santa Montaña",
+  "address": "Picacho-Ajusco km 12.2, Tlalpan, Ciudad de México, Tlalpan, 14734 CDMX",
+  "primary_type": "family_restaurant",
+  "rating": 4.4,
+  "reviews": 2109,
+  "maps_url": "https://maps.google.com/?cid=13240588386543360105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.248725099999998,
+  "lng": -99.24294940000001
  },
  "simicasa": {
   "query": "SimiCasa",

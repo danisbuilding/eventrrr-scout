@@ -1,0 +1,3712 @@
+[
+ {
+  "title": "En el taller del filósofo - Georges Didi-Huberman",
+  "description": "Exhibición presentada por Cultura UNAM en Casa del Lago, Sala 4.",
+  "starts_at": "2026-10-29T00:00:00-06:00",
+  "ends_at": "2027-02-28T23:59:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Casa del Lago, Sala 4",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://cultura.unam.mx/",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Cultura UNAM",
+  "recurring": false,
+  "sources": [
+   "web:cultura-unam:454474f96698"
+  ],
+  "source_links": [
+   {
+    "name": "Cultura UNAM",
+    "url": "https://cultura.unam.mx/"
+   }
+  ],
+  "source_excerpt": "Exhibición: En el taller del filósofo - Georges Didi-Huberman\nCasa del Lago, Sala 4\n29\noctubre\n2026\n28\nfebrero\n2027\nEspeciales\nGuía de actividades culturales\nVarias Sedes\n01\nnoviembre\n2026\n31\ndiciembre\n2026",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Una exposición curada por Cultura UNAM en Casa del Lago que está activa durante diciembre y es relevante para quienes buscan arte institucional en la ciudad."
+ },
+ {
+  "title": "Presenta el MUAC exposición de Olivier Marboeuf",
+  "description": "Exhibición en MUAC, Sala 7 (Planta Alta).",
+  "starts_at": "2026-11-10T00:00:00-06:00",
+  "ends_at": "2027-04-25T23:59:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "MUAC, Sala 7. Planta Alta",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://cultura.unam.mx/",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Cultura UNAM / MUAC",
+  "recurring": false,
+  "sources": [
+   "web:cultura-unam:454474f96698"
+  ],
+  "source_links": [
+   {
+    "name": "Cultura UNAM",
+    "url": "https://cultura.unam.mx/"
+   }
+  ],
+  "source_excerpt": "Artes Visuales\nPresenta el MUAC exposición de Olivier Marboeuf\nMUAC, Sala 7. Planta Alta\n10\nnoviembre\n2026\n25\nabril\n2027\nArtes Visuales",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Exhibición importante en el MUAC que permanece abierta durante diciembre y atrae a quienes siguen la escena contemporánea del museo universitario."
+ },
+ {
+  "title": "Universidad de México 475 + de concebir futuros",
+  "description": "Exhibición en el Colegio de San Ildefonso.",
+  "starts_at": "2026-10-07T00:00:00-06:00",
+  "ends_at": "2027-03-28T23:59:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Colegio de San Ildefonso",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://cultura.unam.mx/",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Cultura UNAM / Colegio de San Ildefonso",
+  "recurring": false,
+  "sources": [
+   "web:cultura-unam:454474f96698"
+  ],
+  "source_links": [
+   {
+    "name": "Cultura UNAM",
+    "url": "https://cultura.unam.mx/"
+   }
+  ],
+  "source_excerpt": "Universidad de México 475 + de concebir futuros\nColegio de San Ildefonso, 1\n07\noctubre\n2026\n28\nmarzo\n2027\nProyectos Digitales",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Una muestra institucional en el histórico Colegio de San Ildefonso que estará en cartelera durante diciembre y es relevante para quienes siguen exposiciones patrimoniales y académicas."
+ },
+ {
+  "title": "El trauma habla a través del cuerpo",
+  "description": "Presentación listada en Cultura UNAM: conferencia/presentación en Museo Universitario del Chopo, Cafetería.",
+  "starts_at": "2026-12-10T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Universitario del Chopo, Cafetería",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://cultura.unam.mx/actividades/Conferencias-y-presentaciones",
+  "category": "Talks & Learning",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Cultura UNAM / Museo Universitario del Chopo",
+  "recurring": false,
+  "sources": [
+   "web:cultura-unam:3f4cd3ad0c1b"
+  ],
+  "source_links": [
+   {
+    "name": "Cultura UNAM - Conferencias y presentaciones",
+    "url": "https://cultura.unam.mx/actividades/Conferencias-y-presentaciones"
+   }
+  ],
+  "source_excerpt": "Conferencias y presentaciones\nConferencias y presentaciones\nEl trauma habla a través del cuerpo\nMuseo Universitario del Chopo, Cafetería\n10\ndiciembre\n2026\n1\n×",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Conferencia/presentación organizada por Cultura UNAM en el Chopo el 10 de diciembre, interesante para quienes siguen temas de cuerpo y trauma."
+ },
+ {
+  "title": "Visita guiada",
+  "description": "Visita guiada por la exposición Álvaro Urbano: Helen. Recorridos que invitan al público a descubrir la exposición a través de la observación, el diálogo y la exploración táctil de distintos materiales.",
+  "starts_at": "2026-12-12T12:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Jumex",
+  "address": "Miguel de Cervantes Saavedra 303, Colonia Granada, 11520 Ciudad de México",
+  "neighborhood": "Granada",
+  "price_text": "Actividad gratuita",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://www.fundacionjumex.org/es/programa",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": "none",
+  "organizer": "Fundación Jumex / Museo Jumex",
+  "recurring": false,
+  "sources": [
+   "web:museo-jumex:9af5bfc07566",
+   "web:museo-jumex:9b71aba58ba6"
+  ],
+  "source_links": [
+   {
+    "name": "Museo Jumex programa",
+    "url": "https://www.fundacionjumex.org/es/programa"
+   },
+   {
+    "name": "Museo Jumex exposiciones",
+    "url": "https://www.fundacionjumex.org/es/exposiciones"
+   }
+  ],
+  "source_excerpt": "Actividad gratuita  \n            SÁBADOS | 12PM\n          \n              Visita guiada\n            \n              Estos recorridos invitan al público a descubrir la exposición Álvaro Urbano: Helen a través de la observación, el diálogo y la exploración táctil de distintos materiales. Al acercarnos a sus formas, texturas y cualidades, la visita propone una experiencia sensorial que amplía nuestra manera de percibir las obras y nos invita a descubrir nuevas relacione…",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Guía gratuito en Museo Jumex que permite una aproximación sensorial a la exposición Álvaro Urbano: Helen; buena opción para público general y visitante de museo."
+ },
+ {
+  "title": "Recorridos táctiles",
+  "description": "Recorridos que invitan a la exploración táctil de materiales y obras como parte del programa público del museo. Actividad enfocada en experiencias sensoriales relacionadas con la exposición Álvaro Urbano: Helen.",
+  "starts_at": "2026-12-12T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Jumex",
+  "address": "Miguel de Cervantes Saavedra 303, Colonia Granada, 11520 Ciudad de México",
+  "neighborhood": "Granada",
+  "price_text": "Actividad gratuita",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://www.fundacionjumex.org/es/programa/4717-recorridos-tactiles",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": "none",
+  "organizer": "Fundación Jumex / Museo Jumex",
+  "recurring": false,
+  "sources": [
+   "web:museo-jumex:9b71aba58ba6",
+   "web:museo-jumex:9af5bfc07566"
+  ],
+  "source_links": [
+   {
+    "name": "Museo Jumex exposiciones",
+    "url": "https://www.fundacionjumex.org/es/exposiciones"
+   },
+   {
+    "name": "Museo Jumex programa",
+    "url": "https://www.fundacionjumex.org/es/programa"
+   }
+  ],
+  "source_excerpt": "RECORRIDOS TÁCTILES\n\n12.DIC.2026\n\nVisitas guiadas por las exposiciones del Museo Jumex con el equipo de educación.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Recorrido táctil gratuito en Museo Jumex, ideal para quienes buscan una experiencia sensorial y accesible dentro de la programación del museo."
+ },
+ {
+  "title": "MINI DOMINGO: TELARAÑAS DE PÍXEL",
+  "description": "Taller infantil en diálogo con la programación del museo. Actividad para niñas y niños que propone explorar materiales y conceptos creativos relacionados con la exposición y la tecnología visual.",
+  "starts_at": "2026-12-13T13:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Jumex",
+  "address": "Miguel de Cervantes Saavedra 303, Colonia Granada, 11520 Ciudad de México",
+  "neighborhood": "Granada",
+  "price_text": "Actividad gratuita con registro previo",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://www.fundacionjumex.org/es/programa/4620-mini-domingo-telaranas-de-pixel",
+  "category": "Creativity & Crafts",
+  "category_alt": "Art & Exhibitions",
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": "Fundación Jumex / Museo Jumex",
+  "recurring": false,
+  "sources": [
+   "web:museo-jumex:9af5bfc07566",
+   "web:museo-jumex:9b71aba58ba6",
+   "web:museo-jumex:f75f6194c3cd"
+  ],
+  "source_links": [
+   {
+    "name": "Museo Jumex programa",
+    "url": "https://www.fundacionjumex.org/es/programa"
+   },
+   {
+    "name": "Museo Jumex exposiciones",
+    "url": "https://www.fundacionjumex.org/es/exposiciones"
+   },
+   {
+    "name": "El don de lenguas (offsite) - Museo Jumex",
+    "url": "https://www.fundacionjumex.org/es/exposiciones/855-el-don-de-lenguas"
+   }
+  ],
+  "source_excerpt": "Actividad gratuita con registro previo  \n            13.DIC.2026 | 1PM\n\nTaller , Niñas y niños\n\nEn diálogo con la exposición Raúl Silva: Gateway, este taller invita a niñas y niños a explorar las redes y conexiones que hacen posible la comunicación tecnológica. A partir del tejido como una tecnología ancestral, crearán piezas de joyería con cables de internet y componentes electrónicos en desuso.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Taller infantil gratuito y con registro previo en Museo Jumex que combina arte y tecnología; recomendación clara para familias con niños."
+ },
+ {
+  "title": "Festival Luces de Invierno (Zócalo)",
+  "description": "Festival Luces de Invierno en el Zócalo de la Ciudad de México con conciertos gratuitos, pastorelas, alumbrado, un nacimiento monumental, venta de artesanías y actividades culturales.",
+  "starts_at": "2026-12-13T00:00:00-06:00",
+  "ends_at": "2027-01-06T23:59:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la Ciudad de México",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/",
+  "category": "Other",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Gobierno de la Ciudad de México / Secretaría de Cultura",
+  "recurring": false,
+  "sources": [
+   "web:m-sporm-s-qu-hacer:abcc3517599c"
+  ],
+  "source_links": [
+   {
+    "name": "Máspormás qué hacer",
+    "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/"
+   }
+  ],
+  "source_excerpt": "El gobierno de CDMX anunciÃ³ una cartelera de actividades para descentralizar las celebraciones navideÃ±as durante este mes de diciembre. Al informar que el ZÃ³calo capitalino serÃ¡ sede del Festival Luces de invierno, que incluirÃ¡ 25 dÃas de conciertos... Todo esto estarÃ¡ disponible del sÃ¡bado 5 al domingo 20 de diciembre de 2026. ... La decoraciÃ³n navideÃ±a en el ZÃ³calo de CDMX formarÃ¡ parte del Festival Luces de Invierno, que se llevarÃ¡ a cabo del 13 de diciembre de 2026 al 6 de enero de 2027.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Amplio festival público y gratuito en el Zócalo con programación de conciertos y actividades navideñas que atrae a gran público; buena opción para quienes buscan eventos gratuitos en la ciudad."
+ },
+ {
+  "title": "Al diablo con la pastorela",
+  "description": "Pastorela \"Al diablo con la pastorela\" en el Centro Cultural José Martí. Función programada como parte de la cartelera navideña de la ciudad.",
+  "starts_at": "2026-12-12T19:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Centro Cultural José Martí",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Secretaría de Cultura / programa navideño CDMX",
+  "recurring": false,
+  "sources": [
+   "web:m-sporm-s-qu-hacer:abcc3517599c"
+  ],
+  "source_links": [
+   {
+    "name": "Máspormás qué hacer",
+    "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/"
+   }
+  ],
+  "source_excerpt": "- Al diablo con la pastorela– SÃ¡bados 5 y 12 de diciembre, a las 19:00 horas, en el Centro Cultural JosÃ© MartÃ\n- Merkadita PerifÃ©rica Festival Guadalupe Reyes– SÃ¡bado 12 de diciembre, a partir de las 12:00 horas en la Faro Azcapotzalco\n- ProyecciÃ³n de El Expresso Polar– Viernes 11 de diciembre, a las 13:00 horas, en el Centro Cultural La PirÃ¡mide",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Pastorela tradicional incluida en la programación navideña municipal; buena actividad familiar nocturna con horario y sede claros."
+ },
+ {
+  "title": "Merkadita Periférica Festival Guadalupe Reyes",
+  "description": "Mercado/festival Guadalupe-Reyes en la FARO Azcapotzalco con puestos y actividades; programado como parte de la oferta navideña de la Ciudad de México.",
+  "starts_at": "2026-12-12T12:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "FARO Azcapotzalco",
+  "address": null,
+  "neighborhood": "Azcapotzalco",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/",
+  "category": "Markets & Design",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Secretaría de Cultura / FARO Azcapotzalco",
+  "recurring": false,
+  "sources": [
+   "web:m-sporm-s-qu-hacer:abcc3517599c"
+  ],
+  "source_links": [
+   {
+    "name": "Máspormás qué hacer",
+    "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/"
+   }
+  ],
+  "source_excerpt": "- Merkadita PerifÃ©rica Festival Guadalupe Reyes– SÃ¡bado 12 de diciembre, a partir de las 12:00 horas en la Faro Azcapotzalco",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Mercado-encuentro navideño en un FARO local; buena opción para compras de temporada y actividades comunitarias."
+ },
+ {
+  "title": "Proyección de El Expresso Polar",
+  "description": "Proyección de la película El Expresso Polar en el Centro Cultural La Pirámide, como parte de la programación navideña de los centros culturales de la ciudad.",
+  "starts_at": "2026-12-11T13:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Centro Cultural La Pirámide",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Secretaría de Cultura / Centro Cultural La Pirámide",
+  "recurring": false,
+  "sources": [
+   "web:m-sporm-s-qu-hacer:abcc3517599c"
+  ],
+  "source_links": [
+   {
+    "name": "Máspormás qué hacer",
+    "url": "https://www.maspormas.com/ciudad/la-diaria/actividades-navidenas-en-cdmx-2026-villas-paseos-nevados-luces-utopias/"
+   }
+  ],
+  "source_excerpt": "- ProyecciÃ³n de El Expresso Polar– Viernes 11 de diciembre, a las 13:00 horas, en el Centro Cultural La PirÃ¡mide",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función familiar diurna dentro de la programación navideña en centros culturales; útil para familias buscando actividades gratuitas o de bajo costo."
+ },
+ {
+  "title": "Nuevas gramáticas de lo humano – La tecnología como medio  para la imaginación",
+  "description": "Visita guiada por la exposición con Anna Roberta Goetz / Berenice Olmedo y Andrew Roberts en conversación con Anna Roberta Goetz. 16:00 h – Visita guiada con Anna Roberta Goetz, curadora de la exposición. 17:00 h – Charla “Nuevas gramáticas de lo humano – La tecnología como medio para la imaginación.”",
+  "starts_at": "2026-12-09T16:00:00-06:00",
+  "ends_at": "2026-12-09T18:00:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Tamayo",
+  "address": null,
+  "neighborhood": "Bosque de Chapultepec Primera Sección",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.museotamayo.org/agenda/nuevas-gramaticas-de-lo-humano---la-tecnologia-como-medio-para-la-imaginacion",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Museo Tamayo",
+  "recurring": false,
+  "sources": [
+   "web:museo-tamayo:c7d85f281238"
+  ],
+  "source_links": [
+   {
+    "name": "Museo Tamayo (agenda page)",
+    "url": "https://www.museotamayo.org/agenda/nuevas-gramaticas-de-lo-humano---la-tecnologia-como-medio-para-la-imaginacion"
+   }
+  ],
+  "source_excerpt": "Nuevas gramáticas de lo humano – La tecnología como medio  para la imaginación\nVisita guiada \nCharla\nVisita guiada por la exposición con Anna Roberta Goetz  /\nBerenice Olmedo y Andrew Roberts en conversación con Anna Roberta Goetz\n16 h – Visita guiada con Anna Roberta Goetz, curadora de la exposición\n17 h – Charla “Nuevas gramáticas de lo humano – La tecnología como medio para la imaginación. Berenice Olmedo y Andrew Roberts en conversación con Anna Roberta Goetz\n¿Cómo influyen las tecnologías en nuestros cuerpos, nuestras identidades y nuestra manera de entender lo que significa ser humanos? Desde sus respectivas prácticas, Berenice Olmedo y Andrew Roberts, artistas participantes en la selección de obras de la 36ª Bienal de São Paulo que presenta el Museo Tamayo, se apropian de materiales y procesos tecnológicos para desarrollar lenguajes visuales y formales propios, que van desde la exploración de las condiciones de la existencia corporal hasta la evocación de los paisajes emocionales de lugares marcados por la experiencia vivida.\nEn la conversación que moderará Anna Roberta Goetz, curadora de la muestra, los artistas explorarán cómo la tecnología no solo moldea nuestras realidades, sino que también se convierte en un medio para la imaginación artística, abriendo nuevas formas de ver, sentir y comprender el mundo.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Una conversación guiada por la curadora de la muestra con dos artistas de la 36ª Bienal de São Paulo; útil para quienes siguen intersecciones entre tecnología y prácticas artísticas."
+ },
+ {
+  "title": "Bestiario fantástico",
+  "description": "Taller abierto. El Museo Tamayo invita a niñas y niños a inventar animales y otros seres inspirados en las obras de la exposición Tamayo, Nieto, Toledo. Los años en París. Ejercicios de dibujo y técnicas pictóricas para crear un bestiario colectivo.",
+  "starts_at": "2026-12-13T12:00:00-06:00",
+  "ends_at": "2026-12-13T15:00:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Tamayo — Sala educativa",
+  "address": null,
+  "neighborhood": "Bosque de Chapultepec Primera Sección",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.museotamayo.org/agenda/bestiario-fantastico-2",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Museo Tamayo",
+  "recurring": false,
+  "sources": [
+   "web:museo-tamayo:032646c2f366"
+  ],
+  "source_links": [
+   {
+    "name": "Museo Tamayo (Bestiario fantástico)",
+    "url": "https://www.museotamayo.org/agenda/bestiario-fantastico-2"
+   }
+  ],
+  "source_excerpt": "Bestiario fantástico\ntaller abierto\nNo items found.\n13\ndic\n2026\n12:00\nh\n→ \n15:00\nSala educativa\nDomingo 13 de diciembre | 12 a 15 h\nEl Museo Tamayo invita a niñas y niños a inventar animales y otros seres inspirados en las obras de la exposición Tamayo, Nieto, Toledo. Los años en París. Los participantes realizarán diversos ejercicios de dibujo y técnicas pictóricas, trabajarán con materiales para probar combinaciones inesperadas de animales y formarán un gran bestiario colectivo.\nTaller abierto es un programa de sesiones guiadas por el equipo de Mediación del museo, dirigido a niñas y niños, en el cual crean, juegan y experimentan con materiales y con las posibilidades del arte.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Un taller familiar y práctico dentro de la exposición, ideal para familias con niños que buscan actividades creativas en el museo."
+ },
+ {
+  "title": "Intercambio de postales",
+  "description": "Museo en familia. Visita y actividad creativa: las familias visitarán la exposición Tamayo, Nieto, Toledo. Los años en París y realizarán juegos y actividades inspiradas en la escritura, el dibujo y la narración de historias para crear una colección de postales que intercambiarán con otras familias.",
+  "starts_at": "2026-12-19T13:00:00-06:00",
+  "ends_at": "2026-12-19T14:00:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Tamayo — Salas 3 y 4",
+  "address": null,
+  "neighborhood": "Bosque de Chapultepec Primera Sección",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.museotamayo.org/agenda/intercambio-de-postales",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Museo Tamayo",
+  "recurring": false,
+  "sources": [
+   "web:museo-tamayo:efe18c954532"
+  ],
+  "source_links": [
+   {
+    "name": "Museo Tamayo (Intercambio de postales)",
+    "url": "https://www.museotamayo.org/agenda/intercambio-de-postales"
+   }
+  ],
+  "source_excerpt": "Intercambio de postales\nMuseo en familia\nNo items found.\n19\ndic\n2026\n13:00\nh\n→ \n14:00\nSalas 3 y 4\nSábado 19 de diciembre | 13 - 14 h\nLas familias participantes visitarán la exposición Tamayo, Nieto, Toledo. Los años en París en compañía del equipo de Mediación del museo; llevarán a cabo juegos y actividades inspiradas en la escritura, el dibujo y la narración de historias. Niñas, niños, jóvenes y adultos crearán una colección de postales que intercambiarán con otras familias para compartir sus ideas, historias y experiencias en el museo.\nMuseo en familia es un programa de visitas y actividades creativas que se realizan dentro de las salas de exposición con el objetivo de que las familias exploren y jueguen juntas. Cada recorrido está diseñado para que los participantes convivan mientras prueban formas divertidas de adentrarse en las obras de arte y expanden su creatividad.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Actividad corta y dirigida a familias para explorar la exposición y crear postales; buena opción para una tarde cultural con niños."
+ },
+ {
+  "title": "Bruno Mars: The Romantic Tour",
+  "description": "Bruno Mars — The Romantic Tour en el Estadio GNP.",
+  "starts_at": "2026-12-07T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Estadio GNP",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "$1,473 a $9,700",
+  "price_min": 1473,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "Diciembre 7\nBruno Mars: The Romantic Tour /// Estadio GNP /// $1,473 a $9,700",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Big international stadium show — headline act likely to draw wide interest."
+ },
+ {
+  "title": "Atarashii Gakko!",
+  "description": "Atarashii Gakko! — First Latin America Tour 2026 en el Velódromo Olímpico de la Ciudad de México.",
+  "starts_at": "2026-12-08T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Velódromo Olímpico",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "$980 a $1,180",
+  "price_min": 980,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "La sensación japonesa ATARASHII GAKKO! se presentará en el Velódromo Olímpico de la Ciudad de México el 8 de diciembre, como parte de su First Latin America Tour 2026\n¿Dónde?: Velódromo Olímpico\n¿Cuándo?: 8 de diciembre\n¿Cuánto?: Desde $1,215.25 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "International act at a large outdoor venue — notable for fans of eclectic J-pop-infused performance."
+ },
+ {
+  "title": "Haute & Freddy",
+  "description": "Haute & Freddy — show headliner en Foro Indie Rocks! (dos fechas).",
+  "starts_at": "2026-12-09T20:00:00-06:00",
+  "ends_at": "2026-12-10T23:00:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro Indie Rocks!",
+  "address": "Zacatecas 43",
+  "neighborhood": "Roma Norte",
+  "price_text": "Desde $570.00 MXN",
+  "price_min": 570,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Foro Indie Rocks!",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "El dúo, Haute & Freddy, tendrá su primer show headliner en la CDMX este 9 y 10 de diciembre en el Foro Indie Rocks!, una propuesta musical repleta de sintetizadores, atmósferas de ensueño y una estética visual única.\n¿Dónde?: Foro Indie Rocks!\n¿Cuándo?: 9 y 10 de diciembre\n¿Cuánto?: Desde $570.00 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Two-night debut headliner at a respected indie venue — good pick for discovering an emerging act."
+ },
+ {
+  "title": "Aterciopelados: 30 años de La Pipa de la Paz",
+  "description": "Aterciopelados celebra 30 años de su álbum 'La Pipa de la Paz' en el Teatro Metropólitan.",
+  "starts_at": "2026-12-10T20:30:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro Metropólitan",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Desde $372.00 MXN",
+  "price_min": 372,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "Para festejar los 30 años de su icónico álbum La Pipa de la Paz, Aterciopelados se presentará este 10 de diciembre en el Teatro Metropólitan. ...\n¿Cuándo?:10 de diciembre\n¿Cuánto?: Desde $372.00 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Anniversary show from an influential Latin rock band — culturally significant and collectible."
+ },
+ {
+  "title": "Gorillaz: The Mountain Tour",
+  "description": "Gorillaz — concierto en Palacio de los Deportes, parte de The Mountain Tour 2026.",
+  "starts_at": "2026-12-11T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Palacio de los Deportes",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Desde $1,215.00 MXN",
+  "price_min": 1215,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "Tras su paso por el festival Corona Capital, Gorillaz ofrecerá un concierto en el Palacio de los Deportes este 11 de diciembre en el marco de su gira The Montain Tour 2026. ...\n¿Cuánto?: Desde $1,215.00 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Major international headliner at a large arena — high-profile, newsworthy concert."
+ },
+ {
+  "title": "Ed Sheeran: Loop Tour",
+  "description": "Ed Sheeran — concierto en Estadio Ciudad de los Deportes.",
+  "starts_at": "2026-12-11T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Estadio Ciudad de los Deportes",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Desde $1,718.00 MXN",
+  "price_min": 1718,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "Ed Sheeran, el aclamado cantautor británico, ha confirmado su regreso a la Ciudad de México para un concierto muy esperado. La cita está programada para el 11 de diciembre en el Estadio Ciudad de los Deportes.\n¿Cuánto?: Desde $1,718.00 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Global superstar performing a stadium show — high demand and mainstream appeal."
+ },
+ {
+  "title": "Benjamin Diamond",
+  "description": "Benjamin Diamond — show en Bar Oriente.",
+  "starts_at": "2026-12-11T21:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Bar Oriente",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Desde $634.65 MXN",
+  "price_min": 634.65,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "Este 11 de diciembre llegará Benjamin Diamond, cantante, compositor y productor francés que forma parte de uno de los capítulos más importantes de la historia del french touch.\n¿Dónde?: Bar Oriente\n¿Cuándo?: 11 de diciembre\n¿Cuánto?: Desde $634.65 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "French-touch artist at a respected underground venue — interesting for electronic music fans."
+ },
+ {
+  "title": "Freestyle World Cup 2026 — Final",
+  "description": "Final de la Freestyle World Cup 2026 en la Arena CDMX.",
+  "starts_at": "2026-12-12T19:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Arena CDMX",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Desde $565.00 MXN",
+  "price_min": 565,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": "Film & Performance",
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "¡Prepárense, amantes del freestyle! El Freestyle World Cup 2026, el evento de improvisación más grande del mundo, será un espectáculo épico. La gran final de esta batalla mundial de rimas se celebrará en la capital mexicana, siendo la imponente Arena CDMX el lugar elegido para albergar el enfrentamiento decisivo el 12 de diciembre de 2026.\n¿Dónde?: Arena CDMX\n¿Cuánto?: Desde $1.318.00 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Major international freestyle competition final held in a large arena — culturally significant for hip-hop community."
+ },
+ {
+  "title": "Silvana Estrada — Auditorio Nacional",
+  "description": "Silvana Estrada — dos conciertos en el Auditorio Nacional presentando Vendrán Suaves Lluvias.",
+  "starts_at": "2026-12-12T20:30:00-06:00",
+  "ends_at": "2026-12-13T22:30:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Auditorio Nacional",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Desde $820.00 MXN",
+  "price_min": 820,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "La magia de Silvana Estrada inundará el Auditorio Nacional este 12 y 13 de diciembre. Prepárate para unas noches donde el alma se libera a través de Vendrán Suaves Lluvias (2025), su más reciente y conmovedora creación.\n¿Dónde?: Auditorio Nacional\n¿Cuándo?: 12 y 13 de diciembre\n¿Cuánto?: Desde $820.00 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Two-night run by a celebrated singer-songwriter at a major venue — great for wider audiences and families."
+ },
+ {
+  "title": "BABYMETAL",
+  "description": "BABYMETAL — concierto en Estadio Fray Nano.",
+  "starts_at": "2026-12-12T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Estadio Fray Nano",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Desde $1,230.00 MXN",
+  "price_min": 1230,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:55c20ef29b26",
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/conoce-los-eventos-del-7-al-13-de-diciembre/"
+   },
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "BABYMETAL regresa a México el 12 de diciembre para un concierto inolvidable en el Estadio Fray Nano de la Ciudad de México. ...\n¿Cuánto?: Desde $1,230.00 MXN",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Popular J-metal act performing a stadium show — high-energy and distinctive genre appeal."
+ },
+ {
+  "title": "San Venus — Lunario del Auditorio Nacional",
+  "description": "San Venus — show de cierre de año en el Lunario del Auditorio Nacional.",
+  "starts_at": "2026-12-13T20:30:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Lunario del Auditorio Nacional",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "$600",
+  "price_min": 600,
+  "currency": "MXN",
+  "url": "http://www.mehaceruido.com/calendario-de-conciertos/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:me-hace-ruido:34c3043c7e5f"
+  ],
+  "source_links": [
+   {
+    "name": "Me Hace Ruido",
+    "url": "http://www.mehaceruido.com/calendario-de-conciertos/"
+   }
+  ],
+  "source_excerpt": "Diciembre 13\nSan Venus /// Lunario del Auditorio Nacional /// $600",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Local punk/emo band closing the year at a known intimate venue — good for genre fans."
+ },
+ {
+  "title": "Titanic: An Immersive Voyage",
+  "description": "Exposición inmersiva que recorre la historia del Titanic desde su construcción en Belfast hasta los restos actuales, con objetos históricos, recreaciones a tamaño real, audioguía y proyecciones inmersivas.",
+  "starts_at": "2026-12-07T11:00:00-06:00",
+  "ends_at": "2027-04-30T23:59:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Expo Reforma",
+  "address": "Av. Morelos 67, col. Juárez, alcaldía Cuauhtémoc, 06600 Ciudad de México, CDMX",
+  "neighborhood": "Juárez",
+  "price_text": "Boletos: Desde $250",
+  "price_min": 250,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/expo-reforma-titanic-an-immersive-voyage-cuauhtemoc-cdmx/",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Exhibition Hub y Fever (según artículo)",
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:61001209db92"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/expo-reforma-titanic-an-immersive-voyage-cuauhtemoc-cdmx/"
+   }
+  ],
+  "source_excerpt": "¿Lo más nuevo de la lista? Titanic: An Immersive Voyage, un recorrido por los secretos y no tan secretos de una de las historias más trágicas y conocidas de la historia en el océano.\n7 Dic 2026 11:00 + más fechas disponibles\nExpo Reforma\n300,00 MXN\nTodo sobre Titanic: An Immersive Voyage\nProducida por Exhibition Hub y Fever, la exposición se mete de lleno en todo lo que rodea al Titanic, y no solo en la noche del choque. Empieza con su construcción en Belfast y termina con los restos que hoy están a miles de metros de profundidad a través de objetos históricos auténticos y recreaciones a tamaño real.\nAl entrar se da una tarjeta de embarque y una audioguía, así que el recorrido se hace siguiendo las historias de los pasajeros y tripulantes reales: el muelle de Southampton, los pasillos de Primera Clase y la Gran Escalera… pero también una sala inmersiva con proyecciones de 360 grados o el memorial con documentos de las investigaciones oficiales.\nLo que debes saber antes de ir a Titanic: An Immersive Voyage en CDMX\n📍 Dónde: Expo Reforma, Av. Morelos 67, col. Juárez, alcaldía Cuauhtémoc, 06600 Ciudad de México, CDMX\n🗓️ Cuándo: hasta abril de 2027\n👥 Quién puede ir: Todas las edades\n🎟️ Boletos: Desde $250",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Gran exposición inmersiva en un recinto céntrico que atrae a públicos amplios y funciona como una oferta familiar destacada para la temporada."
+ },
+ {
+  "title": "Concierto de Navidad en el Castillo de Chapultepec",
+  "description": "Concierto de villancicos y música navideña con el Ensamble Vocal Juvenil del Conservatorio Nacional de Música y el cuarteto invitado Conpazz Ensamble; programa con piezas de Händel, villancicos tradicionales y arreglos corales.",
+  "starts_at": "2026-12-08T12:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Castillo de Chapultepec",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "Costo de entrada al recinto: $105 MXN (visitantes mexicanos) / $210 MXN (extranjeros); entrada gratuita para menores de 13 años, mayores de 60, maestros y estudiantes con credencial vigente, y personas con discapacidad.",
+  "price_min": 105,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/concierto-navideno-castillo-chapultepec/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:25b7b3e1b751"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/concierto-navideno-castillo-chapultepec/"
+   }
+  ],
+  "source_excerpt": "¿Ya tienes plan para el 8 de diciembre? Si todavía no, este martes 8 de diciembre a las 12:00 horas puedes escuchar villancicos, coros de Händel y música navideña de varios países en el Castillo de Chapultepec, a mediodía y sin desvelarte.\nEl concierto de Navidad reúne al Ensamble Vocal Juvenil del Conservatorio Nacional de Música y al cuarteto invitado Conpazz Ensamble. Y sí, ¡suena a posada elegante!\nConsidera que el costo de entrada al recinto es de $105 para visitantes mexicanos y $210 para extranjeros; la entrada es gratuita para menores de 13 años, mayores de 60, maestros y estudiantes con credencial vigente, y personas con discapacidad.\nAsí que ya lo sabes: anota en tu agenda el concierto de Navidad del 8 de diciembre a las 12:00, invita a tu familia o a tus amix y prepara el ánimo (y la voz) para cantar en Chapultepec.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto navideño a mediodía en un icono de la ciudad, ideal para un plan familiar y para quienes disfrutan del repertorio coral clásico."
+ },
+ {
+  "title": "Mercado navideño nocturno",
+  "description": "Mercado navideño nocturno con más de 100 puestos, food area, ponche y música en vivo. Pet friendly. Organiza Más Bazarcito. Entrada gratuita.",
+  "starts_at": "2026-12-20T20:00:00-06:00",
+  "ends_at": "2026-12-21T01:00:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Frontón Bucareli",
+  "address": "Bucareli 118",
+  "neighborhood": "Centro",
+  "price_text": "Entrada gratuita",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://www.maspormas.com/ciudad/la-diaria/mercado-navideno-nocturno-cdmx-fecha/",
+  "category": "Markets & Design",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Más Bazarcito",
+  "recurring": false,
+  "sources": [
+   "web:m-sporm-s-qu-hacer:f36207bdba4a"
+  ],
+  "source_links": [
+   {
+    "name": "Máspormás qué hacer",
+    "url": "https://www.maspormas.com/ciudad/la-diaria/mercado-navideno-nocturno-cdmx-fecha/"
+   }
+  ],
+  "source_excerpt": "¿Quieres visitarlo? Acá en Chilango te contamos todo lo que habrá en el evento, as&iacute; como la fecha y el lugar.\n¿Cuándo y dónde es el mercado navideño nocturno de CDMX?\nPrepara el abrigo, los guantes y el gorrito. El mercado navideño nocturno se llevará a cabo el domingo 20 de diciembre en el Frontón Bucareli y el horario será de 20:00 a 1:00 horas.\nLa entrada al evento navideño será gratuito, así que solo deberás preocuparte por gastar en regalos que comprarás. Lo mejor es que será pet friendly para que llevas a tus perritos a vivir la experiencia contigo.\nLos organizadores del mercado navideño nocturno son Más bazarcito, quienes a través de sus redes sociales anunciaron que para esta primera edición del evento habrá más de 100 puestitos ofreciendo productos.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Mercado nocturno grande y gratuito en Frontón Bucareli con más de 100 puestos y ambiente navideño; buen plan de última hora para compras y salida pet friendly."
+ },
+ {
+  "title": "Actividades de creación navideña - Museo Franz Mayer",
+  "description": "Actividad de creación de elementos navideños organizada por el Museo Franz Mayer (actividad programada para sábado 19 de diciembre).",
+  "starts_at": "2026-12-19T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Museo Franz Mayer",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://grupoanimal.mx/estilo-de-vida/exposiciones-museos-cdmx-diciembre-2026",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Museo Franz Mayer",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:428da1c3f037"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/exposiciones-museos-cdmx-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "Adicionalmente, este mes el muso tendrá actividades el sábado 5 y 19 de diciembre de creación de elementos navideños:\n- Disponible todo diciembre.\nAprovecha ese mes para conocer la primera retrospectiva de gran escala dedicada a la fotógrafa Kati Horna en la capital y la primera muestra individual de su obra en este recinto en el que podrás ver cerca de 191 obras...",
+  "image_url": null,
+  "confidence": 0.6,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Actividad familiar y creativa dentro del Museo Franz Mayer el 19 de diciembre; interesante para quienes buscan planes navideños culturales."
+ },
+ {
+  "title": "La gran posada mexicana",
+  "description": "Concierto de la cantante Rosy Arango lleno de música mexicana, tradición y espíritu navideño.",
+  "starts_at": "2026-12-11T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro de la Ciudad Esperanza Iris",
+  "address": "Donceles 36",
+  "neighborhood": "Centro",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Dirección del Sistema de Teatros de la CDMX",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“La gran posada mexicana”: será un concierto de la cantante Rosy Arango lleno de música mexicana, tradición y espíritu navideño.\n- Cuándo: viernes 11 de diciembre a las 20:00 horas.\n- Dónde: Teatro de la Ciudad Esperanza Iris.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto navideño en el emblemático Teatro de la Ciudad Esperanza Iris; buena opción para escuchar música tradicional en sala histórica."
+ },
+ {
+  "title": "Teoría Butterfly (función)",
+  "description": "Monólogo teatral y musical de la compañía Malandrinas (escrito y dirigido por Jimena Eme Vázquez). Función programada para viernes 11 de diciembre a las 20:00 en el marco de la temporada 3-11 de diciembre.",
+  "starts_at": "2026-12-11T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro A poco No",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Malandrinas / Foro A poco No",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“Teoría Butterfly”: Monólogo teatral y musical de la compañía Malandrinas (escrito y dirigido por Jimena Eme Vázquez) ...\n- Cuándo: del 03 al 11 de diciembre los jueves y viernes a las 20:00 horas, sábado a las 19:00 horas y domingo a las 18:00 horas.\n- Dónde: Foro A poco No.",
+  "image_url": null,
+  "confidence": 0.6,
+  "signals": {
+   "credible_organizer": false,
+   "one_off": false,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Monólogo musical de temporada con montaje político-cultural; interesante para público de teatro contemporáneo."
+ },
+ {
+  "title": "Latidos",
+  "description": "Espectáculo de danza folclórica mexicana de la compañía Zapateando México, que explora raíces prehispánicas, españolas y africanas de la identidad nacional.",
+  "starts_at": "2026-12-11T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro Sergio Magaña",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Teatro Sergio Magaña / Dirección del Sistema de Teatros de la CDMX",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“Latidos”: este es un espectáculo de danza folclórica mexicana de la compañia Zapateando Méxicoque explora las raíces prehispánicas, española y africana de la identidad nacional.\n- Cuándo: Viernes 11 de diciembre 20:00 horas.\n- Dónde: Teatro Sergio Magaña.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Danza folclórica en teatro público; buena opción para familias y quienes buscan danza tradicional en sala."
+ },
+ {
+  "title": "Somos el enemigo",
+  "description": "Obra unipersonal de Cococó Teatro donde una actriz da vida a más de 20 personajes; función el viernes 18 de diciembre a las 20:00.",
+  "starts_at": "2026-12-18T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro Sergio Magaña",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Cococó Teatro / Teatro Sergio Magaña",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“Somos el enemigo”: Esta obra unipersonal de Cococó Teatro parte del CNAEEI, donde una actriz da vida a más de 20 personajes para contar la historia de Mari...\n- Cuándo: Viernes 18 de diciembre a las 20:00 horas.\n- Donde: Teatro Sergio Magaña.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Obra unipersonal potente en programación oficial de teatros; recomendable para público de dramaturgia contemporánea."
+ },
+ {
+  "title": "El Cascanueces",
+  "description": "Presentación del clásico de ballet por la Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli. Función del viernes 18 de diciembre a las 20:00 horas en el Teatro de la Ciudad Esperanza Iris.",
+  "starts_at": "2026-12-18T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro de la Ciudad Esperanza Iris",
+  "address": "Donceles 36",
+  "neighborhood": "Centro",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli / Dirección del Sistema de Teatros de la CDMX",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“El Cascanueces”: Es el clásico de ballet presentado por la Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli, ...\n- Cuándo: Viernes 18 a las 20:00 horas, sábado 19 a las 13:00 y 19:00 y domingo 20 de diciembre a las 13:00 y 18:00 horas.\n- Dónde: Teatro de la Ciudad Esperanza Iris.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": false,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Funciones del clásico navideño en un teatro histórico; ideal para familias durante el fin de semana del 18-20 de diciembre."
+ },
+ {
+  "title": "El Cascanueces (función sábado 19 - 13:00)",
+  "description": "Presentación del clásico de ballet por la Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli. Función el sábado 19 de diciembre a las 13:00 horas.",
+  "starts_at": "2026-12-19T13:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro de la Ciudad Esperanza Iris",
+  "address": "Donceles 36",
+  "neighborhood": "Centro",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli / Dirección del Sistema de Teatros de la CDMX",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“El Cascanueces”: ...\n- Cuándo: Viernes 18 a las 20:00 horas, sábado 19 a las 13:00 y 19:00 y domingo 20 de diciembre a las 13:00 y 18:00 horas.\n- Dónde: Teatro de la Ciudad Esperanza Iris.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": false,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función matutina del ballet clásico, apta para familias y público que busca plan cultural en horario de día."
+ },
+ {
+  "title": "El Cascanueces (función sábado 19 - 19:00)",
+  "description": "Presentación del clásico de ballet por la Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli. Función el sábado 19 de diciembre a las 19:00 horas.",
+  "starts_at": "2026-12-19T19:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro de la Ciudad Esperanza Iris",
+  "address": "Donceles 36",
+  "neighborhood": "Centro",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli / Dirección del Sistema de Teatros de la CDMX",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“El Cascanueces”: ...\n- Cuándo: Viernes 18 a las 20:00 horas, sábado 19 a las 13:00 y 19:00 y domingo 20 de diciembre a las 13:00 y 18:00 horas.\n- Dónde: Teatro de la Ciudad Esperanza Iris.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": false,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función vespertina del ballet clásico en un teatro céntrico; buena opción para la programación cultural nocturna."
+ },
+ {
+  "title": "El Cascanueces (función domingo 20 - 13:00)",
+  "description": "Presentación del clásico de ballet por la Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli. Función el domingo 20 de diciembre a las 13:00 horas.",
+  "starts_at": "2026-12-20T13:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro de la Ciudad Esperanza Iris",
+  "address": "Donceles 36",
+  "neighborhood": "Centro",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli / Dirección del Sistema de Teatros de la CDMX",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“El Cascanueces”: ...\n- Cuándo: Viernes 18 a las 20:00 horas, sábado 19 a las 13:00 y 19:00 y domingo 20 de diciembre a las 13:00 y 18:00 horas.\n- Dónde: Teatro de la Ciudad Esperanza Iris.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": false,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función matutina del clásico navideño el domingo 20; una de las opciones familiares más accesibles del fin de semana."
+ },
+ {
+  "title": "El Cascanueces (función domingo 20 - 18:00)",
+  "description": "Presentación del clásico de ballet por la Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli. Función el domingo 20 de diciembre a las 18:00 horas.",
+  "starts_at": "2026-12-20T18:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro de la Ciudad Esperanza Iris",
+  "address": "Donceles 36",
+  "neighborhood": "Centro",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": null,
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Escuela de Danza Clásica del Centro Cultural Ollin Yoliztli / Dirección del Sistema de Teatros de la CDMX",
+  "recurring": false,
+  "sources": [
+   "web:animal-mx-estilo-de-vida:e0a8ad4d7247"
+  ],
+  "source_links": [
+   {
+    "name": "Animal MX estilo de vida",
+    "url": "https://grupoanimal.mx/estilo-de-vida/cartelera-de-teatro-diciembre-2026"
+   }
+  ],
+  "source_excerpt": "“El Cascanueces”: ...\n- Cuándo: Viernes 18 a las 20:00 horas, sábado 19 a las 13:00 y 19:00 y domingo 20 de diciembre a las 13:00 y 18:00 horas.\n- Dónde: Teatro de la Ciudad Esperanza Iris.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": false,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función vespertina del ballet clásico en el centro histórico, buena para cerrar el domingo con un plan cultural."
+ },
+ {
+  "title": "Movimiento Estudiantil del 68: El derecho de...",
+  "description": "Exposición / especial en el Memorial del 68, CCU Tlatelolco.",
+  "starts_at": "2026-12-10T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "CCU Tlatelolco, Memorial del 68",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://cultura.unam.mx/actividades/Especiales",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Cultura UNAM",
+  "recurring": false,
+  "sources": [
+   "web:cultura-unam:7ebeac67128e"
+  ],
+  "source_links": [
+   {
+    "name": "Cultura UNAM",
+    "url": "https://cultura.unam.mx/actividades/Especiales"
+   }
+  ],
+  "source_excerpt": "Especiales\nMovimieno Estudiantil del 68: El derecho de...\nCCU Tlatelolco, Memorial del 68\n10\ndiciembre\n2026",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Exposición institucional en el Memorial del 68 organizada por Cultura UNAM; relevante por su valor histórico y acceso público."
+ },
+ {
+  "title": "Bienal Internacional de Caricatura Tlatelolco",
+  "description": "Exposición en CCU Tlatelolco, Salón Benito Juárez. Muestra internacional de caricatura.",
+  "starts_at": "2026-10-25T00:00:00-06:00",
+  "ends_at": "2027-01-30T23:59:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "CCU Tlatelolco, Salón Benito Juárez",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://cultura.unam.mx/actividades/Especiales",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Cultura UNAM",
+  "recurring": false,
+  "sources": [
+   "web:cultura-unam:7ebeac67128e"
+  ],
+  "source_links": [
+   {
+    "name": "Cultura UNAM",
+    "url": "https://cultura.unam.mx/actividades/Especiales"
+   }
+  ],
+  "source_excerpt": "Especiales\nBienal Internacional de Caricatura Tlatelolco\nCCU Tlatelolco, Salón Benito Juárez\n25\noctubre\n2026\n30\nenero\n2027",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": false,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Muestra internacional de caricatura en un recinto cultural de la UNAM con calendario amplio que incluye diciembre."
+ },
+ {
+  "title": "ATARASHII GAKKO! se presentará en el Velódromo Olímpico",
+  "description": "Concierto de ATARASHII GAKKO! en el Velódromo Olímpico, CDMX.",
+  "starts_at": "2026-12-08T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Velódromo Olímpico",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-atarashii-gakko-se-presentara-en-el-velodromo-olimpico/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Foro / organizador (ver enlace)",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-atarashii-gakko-se-presentara-en-el-velodromo-olimpico/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: ATARASHII GAKKO! se presentará en el Velódromo Olímpico\nVelódromo Olímpico\nCDMX\nDiciembre\n08",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Gran concierto en un recinto olímpico con venta de boletos; de interés para público masivo."
+ },
+ {
+  "title": "Haute & Freddy se presentará en el Foro Indie Rocks!",
+  "description": "Concierto (sold out según nota) en Foro Indie Rocks!",
+  "starts_at": "2026-12-10T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro Indie Rocks!",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "SOLD OUT",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/sold-out-haute-freddy-se-presentara-en-el-foro-indie-rocks/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Foro Indie Rocks!",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/sold-out-haute-freddy-se-presentara-en-el-foro-indie-rocks/"
+   }
+  ],
+  "source_excerpt": "SOLD OUT: Haute & Freddy se presentará en el Foro Indie Rocks!\nForo Indie Rocks!\nCDMX\nDiciembre\n10",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": true,
+   "vague": false
+  },
+  "highlight_why": "Concierto con entrada ya agotada según la nota; importante para seguidores y avisos de reventa/alertas."
+ },
+ {
+  "title": "El Último Calzada dará un show en el Foro del Tejedor",
+  "description": "Concierto de El Último Calzada en Foro del Tejedor, CDMX.",
+  "starts_at": "2026-12-10T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro del Tejedor",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-el-ultimo-calzada-dara-un-show-en-el-foro-del-tejedor/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Foro del Tejedor / promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-el-ultimo-calzada-dara-un-show-en-el-foro-del-tejedor/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: El Último Calzada dará un show en el Foro del Tejedor\nForo del Tejedor\nCDMX\nDiciembre\n10",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto en foro indie local; útil para público que sigue la escena independiente."
+ },
+ {
+  "title": "Aterciopelados se presentará en el Teatro Metropólitan",
+  "description": "Concierto de Aterciopelados en el Teatro Metropólitan, Ciudad de México.",
+  "starts_at": "2026-12-11T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro Metropólitan",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-aterciopelados-se-presentara-en-el-teatro-metropolitan/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Promotor / Teatro Metropólitan",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-aterciopelados-se-presentara-en-el-teatro-metropolitan/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Aterciopelados se presentará en el Teatro Metropólitan\nTeatro Metropólitan\nCDMX\nDiciembre\n11",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto de banda reconocida en un teatro importante de CDMX; relevante para público general."
+ },
+ {
+  "title": "Ed Sheeran llegará al Estadio Ciudad de los Deportes",
+  "description": "Concierto de Ed Sheeran en Estadio Ciudad de los Deportes, CDMX.",
+  "starts_at": "2026-12-11T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Estadio Ciudad de los Deportes",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-ed-sheeran-llegara-al-estadio-ciudad-de-los-deportes/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Promotor / estadio",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-ed-sheeran-llegara-al-estadio-ciudad-de-los-deportes/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Ed Sheeran llegará al Estadio Ciudad de los Deportes\nEstadio Ciudad de los Deportes\nCDMX\nDiciembre\n11",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto masivo de un artista internacional en un estadio céntrico; de alto interés y demanda."
+ },
+ {
+  "title": "Gorillaz dará un show en el Palacio de los Deportes",
+  "description": "Concierto de Gorillaz en el Palacio de los Deportes, CDMX.",
+  "starts_at": "2026-12-12T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Palacio de los Deportes",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-gorillaz-dara-un-show-en-el-palacio-de-los-deportes/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Promotor / Palacio de los Deportes",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-gorillaz-dara-un-show-en-el-palacio-de-los-deportes/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Gorillaz dará un show en el Palacio de los Deportes\nPalacio de los Deportes\nCDMX\nDiciembre\n12",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto de banda internacional importante en un gran recinto; altamente relevante."
+ },
+ {
+  "title": "BABYMETAL llegará al Estadio Fray Nano",
+  "description": "Concierto de BABYMETAL en Estadio Fray Nano, CDMX.",
+  "starts_at": "2026-12-12T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Estadio Fray Nano",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-babymetal-llegara-al-estadio-fray-nano/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-babymetal-llegara-al-estadio-fray-nano/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: BABYMETAL llegará al Estadio Fray Nano\nEstadio Fray Nano\nCDMX\nDiciembre\n12",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto de grupo internacional en estadio pequeño; atrae público nicho de metal/j-pop."
+ },
+ {
+  "title": "Freestyle World Cup 2026 en Arena CDMX",
+  "description": "Evento deportivo/competencia en la Arena CDMX.",
+  "starts_at": "2026-12-12T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Arena CDMX",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-freestyle-world-cup-2026-llegara-a-la-arena-cdmx/",
+  "category": "Wellness & Sport",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Organizadores del evento / Arena CDMX",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-freestyle-world-cup-2026-llegara-a-la-arena-cdmx/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Freestyle World Cup 2026 llegará a la Arena CDMX\nArena CDMX\nCDMX\nDiciembre\n12",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Evento deportivo internacional en Arena CDMX; interesante para aficionados a competencias urbanas."
+ },
+ {
+  "title": "GUFI llegará al Foro Indie Rocks!",
+  "description": "Concierto de GUFI en Foro Indie Rocks!, Ciudad de México.",
+  "starts_at": "2026-12-12T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro Indie Rocks!",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-gufi-llegara-al-foro-indie-rocks/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Foro Indie Rocks!",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-gufi-llegara-al-foro-indie-rocks/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: GUFI llegará al Foro Indie Rocks!\nForo Indie Rocks!\nCDMX\nDiciembre\n12",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto en foro independiente, útil para quienes siguen la escena local."
+ },
+ {
+  "title": "Silvana Estrada se presentará en el Auditorio Nacional (nueva fecha)",
+  "description": "Concierto de Silvana Estrada en Auditorio Nacional, nueva fecha anunciada.",
+  "starts_at": "2026-12-13T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Auditorio Nacional",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/nueva-fecha-silvana-estrada-se-presentara-en-el-auditorio-nacional/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Auditorio Nacional / promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/nueva-fecha-silvana-estrada-se-presentara-en-el-auditorio-nacional/"
+   }
+  ],
+  "source_excerpt": "NUEVA FECHA: Silvana Estrada se presentará en el Auditorio Nacional\nAuditorio Nacional\nCDMX\nDiciembre\n13",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Artista popular en Auditorio Nacional; buena oportunidad para público folk/indie."
+ },
+ {
+  "title": "San Venus se presentará en El Lunario",
+  "description": "Concierto de San Venus en El Lunario del Auditorio Nacional.",
+  "starts_at": "2026-12-13T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Lunario del Auditorio Nacional",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-san-venus-se-presentara-en-el-lunario/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Lunario / promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-san-venus-se-presentara-en-el-lunario/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: San Venus se presentará en El Lunario\nLunario del Auditorio Nacional\nCDMX\nDiciembre\n13",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto en un espacio para artistas emergentes dentro del circuito del Auditorio."
+ },
+ {
+  "title": "Mini Bazar de Bandas llegará a House of Vans",
+  "description": "Mini bazar de bandas en House of Vans, CDMX.",
+  "starts_at": "2026-12-13T00:00:00-06:00",
+  "ends_at": "2026-12-13T23:59:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "House of Vans",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.indierocks.mx/agenda/mini-bazar-de-bandas-llegara-a-house-of-vans/",
+  "category": "Markets & Design",
+  "category_alt": "Music",
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "House of Vans",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/mini-bazar-de-bandas-llegara-a-house-of-vans/"
+   }
+  ],
+  "source_excerpt": "Mini Bazar de Bandas llegará a House of Vans\nHouse of Vans\nCDMX\nDiciembre\n13",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Mercado/encuentro de bandas independiente en House of Vans, interesante para descubrir música local y merch."
+ },
+ {
+  "title": "Clubz dará un show en el Lunario",
+  "description": "Concierto de Clubz en Lunario del Auditorio Nacional.",
+  "starts_at": "2026-12-15T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Lunario del Auditorio Nacional",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-clubz-dara-un-show-en-el-lunario/",
+  "category": "Music",
+  "category_alt": "Clubs & Parties",
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Lunario / promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-clubz-dara-un-show-en-el-lunario/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Clubz dará un show en el Lunario\nLunario del Auditorio Nacional\nCDMX\nDiciembre\n15",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto indoor de banda reconocida en Lunario; buena opción para público indie/alternative."
+ },
+ {
+  "title": "División Minúscula llegará al Palacio de los Deportes",
+  "description": "Concierto de División Minúscula en Palacio de los Deportes, CDMX.",
+  "starts_at": "2026-12-18T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Palacio de los Deportes",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-division-minuscula-llegara-al-palacio-de-los-deportes/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Promotor / Palacio de los Deportes",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-division-minuscula-llegara-al-palacio-de-los-deportes/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: División Minúscula llegará al Palacio de los Deportes\nPalacio de los Deportes\nCDMX\nDiciembre\n18",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto de banda nacional popular en un gran recinto; de interés para audiencias amplias."
+ },
+ {
+  "title": "Sleeping With Sirens dará un show en Foro Teambro",
+  "description": "Concierto de Sleeping With Sirens en Foro Teambro, CDMX.",
+  "starts_at": "2026-12-19T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro Teambro",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-sleeping-with-sirens-dara-un-show-en-foro-teambro/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Foro Teambro / promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-sleeping-with-sirens-dara-un-show-en-foro-teambro/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Sleeping With Sirens dará un show en Foro Teambro\nForo Teambro\nCDMX\nDiciembre\n19",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto de banda internacional en foro especializado; relevante para fans del post-hardcore."
+ },
+ {
+  "title": "Javiera Mena regresará al Lunario",
+  "description": "Concierto de Javiera Mena en Lunario del Auditorio Nacional.",
+  "starts_at": "2026-12-20T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Lunario del Auditorio Nacional",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-javiera-mena-regresara-al-lunario/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": null,
+  "umbrella": null,
+  "organizer": "Lunario / promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-javiera-mena-regresara-al-lunario/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Javiera Mena regresará al Lunario\nLunario del Auditorio Nacional\nCDMX\nDiciembre\n20",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Regreso de artista electropop en espacio íntimo; atractivo para público de música alternativa."
+ },
+ {
+  "title": "Slaughter to Prevail dará un show en el Velódromo Olímpico",
+  "description": "Concierto de Slaughter to Prevail en el Velódromo Olímpico, CDMX.",
+  "starts_at": "2026-12-20T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Velódromo Olímpico",
+  "address": null,
+  "neighborhood": null,
+  "price_text": "PRECIOS: ver nota",
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://www.indierocks.mx/agenda/precios-slaughter-to-prevail-dara-un-show-en-el-velodromo-olimpico/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Promotor",
+  "recurring": false,
+  "sources": [
+   "web:indie-rocks-agenda:da445999d467"
+  ],
+  "source_links": [
+   {
+    "name": "Indie Rocks agenda",
+    "url": "https://www.indierocks.mx/agenda/precios-slaughter-to-prevail-dara-un-show-en-el-velodromo-olimpico/"
+   }
+  ],
+  "source_excerpt": "PRECIOS: Slaughter to Prevail dará un show en el Velódromo Olímpico\nVelódromo Olímpico\nCDMX\nDiciembre\n20",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": true,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto de metal extremo en un recinto grande; notable para fans del género."
+ },
+ {
+  "title": "Lágrimas de agua dulce",
+  "description": "Las lágrimas de Sofía no son como las de cualquier otra persona; en un pueblo con sequía su don es codiciado. Farsa cómica de la compañía Chac Bolay. Duración: 60 minutos. Público: +7.",
+  "starts_at": "2026-11-07T13:00:00-06:00",
+  "ends_at": "2026-12-13T14:00:00-06:00",
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Centro Cultural Helénico - Foro La Gruta",
+  "address": "Avenida Revolución 1500, Esquina con Manuel M. Ponce, Guadalupe Inn, C.P. 01020, Ciudad de México",
+  "neighborhood": "Guadalupe Inn",
+  "price_text": "$248.00",
+  "price_min": 248,
+  "currency": "MXN",
+  "url": "https://helenico.gob.mx/cartelera/detalle/340628/lagrimas-de-agua-dulce",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": "Centro Cultural Helénico",
+  "recurring": false,
+  "sources": [
+   "web:teatro-hel-nico-cartelera:94313fba7465",
+   "web:teatro-hel-nico-cartelera:1df43f49dea8"
+  ],
+  "source_links": [
+   {
+    "name": "Teatro Helénico cartelera (detalle)",
+    "url": "https://helenico.gob.mx/cartelera/detalle/340628/lagrimas-de-agua-dulce"
+   },
+   {
+    "name": "Teatro Helénico cartelera (Foro La Gruta)",
+    "url": "https://helenico.gob.mx/cartelera?espacio=foro-la-gruta"
+   }
+  ],
+  "source_excerpt": "Lágrimas de agua dulce\n¿Qué precio tiene una lágrima?\nSobre la obra\nSinopsis\nCompañía: Chac Bolay\nLas lágrimas de Sofía no son como las de cualquier otra persona, sus lágrimas son dulces y, en un pueblo como el suyo en el que predomina la sequía, este es un don muy codiciado por los adultos quienes la obligan a llorar a cántaros para que pueda abastecer de agua el poblado. La avaricia, el egoísmo, la amistad y el amor son los protagonistas de esta historia que, aunque no tiene un final feliz, nos deja con lágrimas de agua dulce.\nDuración: 60 minutos\nPúblico: +7\nGénero: farsa cómica\nAutor\nJaime Chabaud\nDirección\nGabriela Núñez\nElenco\nAurora Gonzvel, Fabiola Rojo, Aitana Valle, César Chagolla, Luis Miguel Moreno y Diego Collazo\nMás información\nHorarios y precios\ndel 07 de noviembre al 13 de diciembre de 2026\nsábado y domingo, 13:00 a 14:00 hrs.\n$248.00\nInfantil\nEspacio\nCentro Cultural Helénico - Foro La Gruta\nDirección\nAvenida Revolución 1500 , Esquina con Manuel M. Ponce",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función infantil de teatro familiar y corta duración en el Foro La Gruta, útil para familias buscando opciones de fin de semana."
+ },
+ {
+  "title": "Algodón de azúcar",
+  "description": "Un hombre se encuentra con tres payasos que lo invitan a recorrer las atracciones de una feria abandonada (producción en Teatro Helénico).",
+  "starts_at": "2026-11-09T00:00:00-06:00",
+  "ends_at": "2026-12-16T00:00:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro Helénico",
+  "address": "Av. Revolución 1500, Guadalupe Inn, C.P. 01020, Ciudad de México",
+  "neighborhood": "Guadalupe Inn",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://helenico.gob.mx/cartelera?espacio=centro-cultural-helenico",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Centro Cultural Helénico",
+  "recurring": false,
+  "sources": [
+   "web:teatro-hel-nico-cartelera:73dab8508dfe",
+   "web:cartelera-de-teatro-cdmx:e87a2d244a3b"
+  ],
+  "source_links": [
+   {
+    "name": "Teatro Helénico cartelera (Centro Cultural Helénico)",
+    "url": "https://helenico.gob.mx/cartelera?espacio=centro-cultural-helenico"
+   },
+   {
+    "name": "Cartelera de Teatro CDMX",
+    "url": "https://carteleradeteatro.mx/genero/lunes/"
+   }
+  ],
+  "source_excerpt": "Teatro Helénico\nAlgodón de azúcar\ndel 09 de noviembre al 16 de diciembre de 2026\nVer Más\n...\nAlgodón de azúcar\nUn hombre se encuentra con tres payasos que lo invitan a recorrer las atracciones de una feria abandonada.\nTeatro del Centro Cultural Helénico",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Obra incluida en la cartelera del Teatro Helénico con funciones durante noviembre y diciembre; buena opción de teatro contemporáneo en la zona."
+ },
+ {
+  "title": "Nunca he estado en Dublín",
+  "description": "Obra en cartelera en el Teatro Helénico; temporada del 28 de noviembre al 13 de diciembre de 2026.",
+  "starts_at": "2026-11-28T00:00:00-06:00",
+  "ends_at": "2026-12-13T00:00:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro Helénico",
+  "address": "Av. Revolución 1500, Guadalupe Inn, C.P. 01020, Ciudad de México",
+  "neighborhood": "Guadalupe Inn",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://helenico.gob.mx/cartelera?espacio=centro-cultural-helenico",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Centro Cultural Helénico",
+  "recurring": false,
+  "sources": [
+   "web:teatro-hel-nico-cartelera:73dab8508dfe"
+  ],
+  "source_links": [
+   {
+    "name": "Teatro Helénico cartelera (Centro Cultural Helénico)",
+    "url": "https://helenico.gob.mx/cartelera?espacio=centro-cultural-helenico"
+   }
+  ],
+  "source_excerpt": "Teatro Helénico\nNunca he estado en Dublín\ndel 28 de noviembre al 13 de diciembre de 2026\nVer Más",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Temporada breve en el Helénico que culmina a mediados de diciembre; recomendable para quienes siguen la cartelera teatral del centro."
+ },
+ {
+  "title": "Duelo de brujos o de cómo un día pierdes la creatividad",
+  "description": "Obra en cartelera en el Teatro Helénico: temporada del 31 de octubre al 13 de diciembre de 2026.",
+  "starts_at": "2026-10-31T00:00:00-05:00",
+  "ends_at": "2026-12-13T00:00:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Teatro Helénico",
+  "address": "Av. Revolución 1500, Guadalupe Inn, C.P. 01020, Ciudad de México",
+  "neighborhood": "Guadalupe Inn",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://helenico.gob.mx/cartelera?espacio=centro-cultural-helenico",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Centro Cultural Helénico",
+  "recurring": false,
+  "sources": [
+   "web:teatro-hel-nico-cartelera:73dab8508dfe"
+  ],
+  "source_links": [
+   {
+    "name": "Teatro Helénico cartelera (Centro Cultural Helénico)",
+    "url": "https://helenico.gob.mx/cartelera?espacio=centro-cultural-helenico"
+   }
+  ],
+  "source_excerpt": "Teatro Helénico\nDuelo de brujos o de cómo un día pierdes la creatividad\ndel 31 de octubre al 13 de diciembre de 2026\nVer Más",
+  "image_url": null,
+  "confidence": 0.6,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Obra de larga temporada en Helénico que finaliza el 13 de diciembre; fecha relevante para quienes siguen la cartelera del teatro."
+ },
+ {
+  "title": "Las dos Cassandras",
+  "description": "Obra en cartelera en el Foro La Gruta: temporada del 16 de noviembre al 15 de diciembre de 2026.",
+  "starts_at": "2026-11-16T00:00:00-06:00",
+  "ends_at": "2026-12-15T00:00:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro La Gruta",
+  "address": "Avenida Revolución 1500, Guadalupe Inn, C.P. 01020, Ciudad de México",
+  "neighborhood": "Guadalupe Inn",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://helenico.gob.mx/cartelera?espacio=foro-la-gruta",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Centro Cultural Helénico",
+  "recurring": false,
+  "sources": [
+   "web:teatro-hel-nico-cartelera:1df43f49dea8"
+  ],
+  "source_links": [
+   {
+    "name": "Teatro Helénico cartelera (Foro La Gruta)",
+    "url": "https://helenico.gob.mx/cartelera?espacio=foro-la-gruta"
+   }
+  ],
+  "source_excerpt": "Foro La Gruta\nLas dos Cassandras\ndel 16 de noviembre al 15 de diciembre de 2026\nVer Más",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Temporada en el Foro La Gruta que se extiende hasta mediados de diciembre; interés para público que revisa obras alternativas en Helénico."
+ },
+ {
+  "title": "AGOSTO. CONDADO DE OSAGE",
+  "description": "Temporada en el Foro La Gruta del 28 de noviembre de 2026 al 07 de febrero de 2027; tragicomedia familiar con humor negro (información en cartelera del Foro La Gruta).",
+  "starts_at": "2026-11-28T00:00:00-06:00",
+  "ends_at": "2027-02-07T00:00:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Foro La Gruta",
+  "address": "Avenida Revolución 1500, Guadalupe Inn, C.P. 01020, Ciudad de México",
+  "neighborhood": "Guadalupe Inn",
+  "price_text": null,
+  "price_min": null,
+  "currency": "MXN",
+  "url": "https://helenico.gob.mx/cartelera?espacio=foro-la-gruta",
+  "category": "Film & Performance",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Centro Cultural Helénico",
+  "recurring": false,
+  "sources": [
+   "web:teatro-hel-nico-cartelera:1df43f49dea8"
+  ],
+  "source_links": [
+   {
+    "name": "Teatro Helénico cartelera (Foro La Gruta)",
+    "url": "https://helenico.gob.mx/cartelera?espacio=foro-la-gruta"
+   }
+  ],
+  "source_excerpt": "Foro La Gruta\nAGOSTO. CONDADO DE OSAGE\ndel 28 de noviembre de 2026 al 07 de febrero de 2027\nVer Más\n¡Vive la experiencia Helénico!\nInformes: 55 41 55 09 00",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Temporada extensa que cruza diciembre y enero; recomendable para quienes buscan una tragicomedia de temporada en La Gruta."
+ },
+ {
+  "title": "Luces de Invierno 2026",
+  "description": "Festival navideño en la Plaza de la Constitución con alumbrado, piñatas monumentales, nacimiento animatrónico, pabellones de comida y artesanías, pastorelas y conciertos gratuitos del 13 de diciembre de 2026 al 6 de enero de 2027.",
+  "starts_at": "2026-12-13T00:00:00-06:00",
+  "ends_at": "2027-01-06T23:59:00-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Other",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": null,
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Durante una conferencia de prensa realizada este viernes 4 de diciembre, el Gobierno de la Ciudad de México dio a conocer los detalles de Luces de Invierno, el festival navideño que se realizará del 13 de diciembre de 2026 al 6 de enero de 2027 en la Plaza de la Constitución.... Además de los conciertos navideños, este diciembre también podrás disfrutar de una presentación gratuita de El Cascanueces en el Zócalo, del espectáculo Navidades en México del Ballet Folklórico de Amalia Hernández y del tradicional alumbrado navideño de la Plaza de la Constitución.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Gran festival público y gratuito en el Zócalo con decoraciones monumentales y programación diaria durante la temporada navideña; ideal para familias y paseos nocturnos."
+ },
+ {
+  "title": "Majo Aguilar",
+  "description": "Concierto gratuito inaugural de la cartelera de Luces de Invierno 2026 en el Zócalo de la CDMX.",
+  "starts_at": "2026-12-13T19:30:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "La encargada de inaugurar la cartelera de conciertos será Majo Aguilar, quien se presentará el domingo 13 de diciembre a las 19:30 horas.... 📍 Zócalo de la CDMX, Centro Histórico 📅 Del 13 de diciembre de 2026 al 6 de enero de 2027 🎟️ Entrada libre",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto gratuito que abre la programación del festival navideño en el Zócalo; buena opción para quienes buscan un plan nocturno accesible."
+ },
+ {
+  "title": "Los Cojolites",
+  "description": "Concierto gratuito en el Zócalo como parte de la programación de Luces de Invierno 2026.",
+  "starts_at": "2026-12-14T20:30:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Cartelera de conciertos gratis en el Zócalo de CDMX durante diciembre de 2026 - Domingo 13 de diciembre: Majo Aguilar | 19:30 horas - Lunes 14 de diciembre: Los Cojolites | 20:30 horas ... 🎟️ Entrada libre",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Actuación gratuita de una agrupación representativa de son istmeño en la programación navideña del Zócalo; accesible y con ambiente festivo."
+ },
+ {
+  "title": "Los Panchos",
+  "description": "Concierto gratuito de boleros en el Zócalo como parte de Luces de Invierno 2026.",
+  "starts_at": "2026-12-17T20:30:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Cartelera de conciertos gratis en el Zócalo de CDMX durante diciembre de 2026 ... - Jueves 17 de diciembre: Los Panchos | 20:30 horas ... 🎟️ Entrada libre",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Noche de boleros gratis en el Zócalo, ideal para quienes buscan música tradicional en un ambiente al aire libre."
+ },
+ {
+  "title": "Ballet Folklórico de México de Amalia Hernández (Navidades en México)",
+  "description": "Presentación gratuita del Ballet Folklórico de México con el espectáculo 'Navidades en México' como parte de la programación de Luces de Invierno 2026.",
+  "starts_at": "2026-12-18T20:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Performance",
+  "category_alt": "Music",
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Viernes 18 de diciembre: Ballet Folklórico de México de Amalia Hernández (Navidades en México) | 20:00 horas ... Recuerda que todos estos espectáculos serán de entrada libre y que la programación está sujeta a cambios sin previo aviso.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función gratuita de un elenco icónico de danza mexicana en el Zócalo; recomendable por su valor cultural y adecuación para toda la familia."
+ },
+ {
+  "title": "La Castañeda",
+  "description": "Concierto gratuito en el Zócalo como parte de la cartelera de Luces de Invierno 2026.",
+  "starts_at": "2026-12-19T19:25:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Sábado 19 de diciembre: La Castañeda | 19:25 horas ... Recuerda que todos estos espectáculos serán de entrada libre y que la programación está sujeta a cambios sin previo aviso.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto gratuito de una banda representativa del rock alternativo en un espacio público y festivo; buena opción nocturna."
+ },
+ {
+  "title": "Jot Dog",
+  "description": "Concierto gratuito en el Zócalo como parte de la programación de Luces de Invierno 2026.",
+  "starts_at": "2026-12-20T19:55:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Domingo 20 de diciembre: Jot Dog | 19:55 horas ... Recuerda que todos estos espectáculos serán de entrada libre y que la programación está sujeta a cambios sin previo aviso.",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Concierto nocturno gratuito en el Zócalo; atractivo para quienes buscan pop/rock ochentero en vivo con ambiente festivo."
+ },
+ {
+  "title": "El Cascanueces (Escuela de Danza del Centro Cultural Ollin Yoliztli)",
+  "description": "Presentación del ballet El Cascanueces a cargo de la Escuela de Danza del Centro Cultural Ollin Yoliztli en el Zócalo, dentro de la programación de Luces de Invierno 2026.",
+  "starts_at": "2026-12-21T18:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Film & Performance",
+  "category_alt": "Music",
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Lunes 21 de diciembre: El Cascanueces, con la Escuela de Danza del Centro Cultural Ollin Yoliztli | 18:00 horas - Lunes 21 de diciembre: Mariachi Vargas de Tecalitlán | 19:50 horas ... 🎟️ Entrada libre",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Función gratuita del ballet clásico en un escenario al aire libre: buena opción cultural y familiar dentro del festival."
+ },
+ {
+  "title": "Mariachi Vargas de Tecalitlán",
+  "description": "Presentación gratuita del Mariachi Vargas de Tecalitlán en el Zócalo como parte de Luces de Invierno 2026.",
+  "starts_at": "2026-12-21T19:50:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zócalo de la CDMX",
+  "address": "Plaza de la Constitución, Centro Histórico, Ciudad de México",
+  "neighborhood": "Centro Histórico",
+  "price_text": "Entrada libre",
+  "price_min": 0,
+  "currency": "MXN",
+  "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": true,
+  "umbrella": "none",
+  "organizer": null,
+  "recurring": false,
+  "sources": [
+   "web:cdmx-secreta-web:27abfcac603e"
+  ],
+  "source_links": [
+   {
+    "name": "CDMX Secreta (web)",
+    "url": "https://cdmxsecreta.com/conciertos-gratis-zocalo-navidad-2026/"
+   }
+  ],
+  "source_excerpt": "Lunes 21 de diciembre: El Cascanueces, con la Escuela de Danza del Centro Cultural Ollin Yoliztli | 18:00 horas - Lunes 21 de diciembre: Mariachi Vargas de Tecalitlán | 19:50 horas ... 🎟️ Entrada libre",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": true,
+   "umbrella_anchor": true,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Actuación gratuita de uno de los mariachis más célebres de México en la programación navideña del Zócalo; ideal para disfrutar música tradicional."
+ },
+ {
+  "title": "ZINCO HOUSE BAND TOCA LA MÚSICA DE STEVIE WONDER",
+  "description": "Concierto en Zinco Jazz Club.",
+  "starts_at": "2026-12-09T21:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zinco Jazz Club",
+  "address": "Calle de Motolinia 20, Centro Histórico de la Ciudad de México, Centro, Cuauhtémoc, C.P. 06050 Ciudad de México, CDMX",
+  "neighborhood": "Centro Histórico",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.zincojazz.com/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Zinco Jazz Club",
+  "recurring": false,
+  "sources": [
+   "web:zinco-jazz-club:135882f27a12"
+  ],
+  "source_links": [
+   {
+    "name": "Zinco Jazz Club",
+    "url": "https://www.zincojazz.com/"
+   }
+  ],
+  "source_excerpt": "Próximamente\nDom 6/12/2026MIKI YAMANAKA TRÍO FEAT. JIMMY MACBRIDE9PM - 9PM\nMié 9/12/2026ZINCO HOUSE BAND TOCA LA MÚSICA DE STEVIE WONDER9PM - 9PM\nJue 10/12/2026LOS SEÑORES BLUES BAND9PM - 9PM\nVie 11/12/2026ADRIEN BRANDEIS TRÍO9PM - 9PM\nSáb 12/12/2026WAYNE TUCKER TRÍO9PM - 9PM\nMié 16/12/2026MAC MILLER TRIBUTO POR YANKO TÉLLEZ Y LA ZINCO HOUSE BAND9PM - 9PM",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Una fecha de la residencia/jam de la Zinco House Band en un club conocido; buena opción para quienes buscan jazz y funk en el Centro."
+ },
+ {
+  "title": "LOS SEÑORES BLUES BAND",
+  "description": "Concierto en Zinco Jazz Club.",
+  "starts_at": "2026-12-10T21:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zinco Jazz Club",
+  "address": "Calle de Motolinia 20, Centro Histórico de la Ciudad de México, Centro, Cuauhtémoc, C.P. 06050 Ciudad de México, CDMX",
+  "neighborhood": "Centro Histórico",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.zincojazz.com/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Zinco Jazz Club",
+  "recurring": false,
+  "sources": [
+   "web:zinco-jazz-club:135882f27a12"
+  ],
+  "source_links": [
+   {
+    "name": "Zinco Jazz Club",
+    "url": "https://www.zincojazz.com/"
+   }
+  ],
+  "source_excerpt": "Próximamente\nDom 6/12/2026MIKI YAMANAKA TRÍO FEAT. JIMMY MACBRIDE9PM - 9PM\nMié 9/12/2026ZINCO HOUSE BAND TOCA LA MÚSICA DE STEVIE WONDER9PM - 9PM\nJue 10/12/2026LOS SEÑORES BLUES BAND9PM - 9PM\nVie 11/12/2026ADRIEN BRANDEIS TRÍO9PM - 9PM\nSáb 12/12/2026WAYNE TUCKER TRÍO9PM - 9PM\nMié 16/12/2026MAC MILLER TRIBUTO POR YANKO TÉLLEZ Y LA ZINCO HOUSE BAND9PM - 9PM",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Fecha puntual de blues en uno de los clubes de jazz más reconocidos del Centro Histórico."
+ },
+ {
+  "title": "ADRIEN BRANDEIS TRÍO",
+  "description": "Concierto en Zinco Jazz Club.",
+  "starts_at": "2026-12-11T21:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zinco Jazz Club",
+  "address": "Calle de Motolinia 20, Centro Histórico de la Ciudad de México, Centro, Cuauhtémoc, C.P. 06050 Ciudad de México, CDMX",
+  "neighborhood": "Centro Histórico",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.zincojazz.com/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Zinco Jazz Club",
+  "recurring": false,
+  "sources": [
+   "web:zinco-jazz-club:135882f27a12"
+  ],
+  "source_links": [
+   {
+    "name": "Zinco Jazz Club",
+    "url": "https://www.zincojazz.com/"
+   }
+  ],
+  "source_excerpt": "Próximamente\nDom 6/12/2026MIKI YAMANAKA TRÍO FEAT. JIMMY MACBRIDE9PM - 9PM\nMié 9/12/2026ZINCO HOUSE BAND TOCA LA MÚSICA DE STEVIE WONDER9PM - 9PM\nJue 10/12/2026LOS SEÑORES BLUES BAND9PM - 9PM\nVie 11/12/2026ADRIEN BRANDEIS TRÍO9PM - 9PM\nSáb 12/12/2026WAYNE TUCKER TRÍO9PM - 9PM\nMié 16/12/2026MAC MILLER TRIBUTO POR YANKO TÉLLEZ Y LA ZINCO HOUSE BAND9PM - 9PM",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Trío de jazz en un club íntimo y con programación nocturna constante; buena opción para aficionados al piano y combos pequeños."
+ },
+ {
+  "title": "WAYNE TUCKER TRÍO",
+  "description": "Concierto en Zinco Jazz Club.",
+  "starts_at": "2026-12-12T21:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zinco Jazz Club",
+  "address": "Calle de Motolinia 20, Centro Histórico de la Ciudad de México, Centro, Cuauhtémoc, C.P. 06050 Ciudad de México, CDMX",
+  "neighborhood": "Centro Histórico",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.zincojazz.com/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Zinco Jazz Club",
+  "recurring": false,
+  "sources": [
+   "web:zinco-jazz-club:135882f27a12"
+  ],
+  "source_links": [
+   {
+    "name": "Zinco Jazz Club",
+    "url": "https://www.zincojazz.com/"
+   }
+  ],
+  "source_excerpt": "Próximamente\nDom 6/12/2026MIKI YAMANAKA TRÍO FEAT. JIMMY MACBRIDE9PM - 9PM\nMié 9/12/2026ZINCO HOUSE BAND TOCA LA MÚSICA DE STEVIE WONDER9PM - 9PM\nJue 10/12/2026LOS SEÑORES BLUES BAND9PM - 9PM\nVie 11/12/2026ADRIEN BRANDEIS TRÍO9PM - 9PM\nSáb 12/12/2026WAYNE TUCKER TRÍO9PM - 9PM\nMié 16/12/2026MAC MILLER TRIBUTO POR YANKO TÉLLEZ Y LA ZINCO HOUSE BAND9PM - 9PM",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Trío internacional en un club con sonido y ambiente ideales para escuchar jazz en vivo en el Centro Histórico."
+ },
+ {
+  "title": "MAC MILLER TRIBUTO POR YANKO TÉLLEZ Y LA ZINCO HOUSE BAND",
+  "description": "Tributo a Mac Miller en Zinco Jazz Club con la Zinco House Band y Yanko Téllez.",
+  "starts_at": "2026-12-16T21:00:00-06:00",
+  "ends_at": null,
+  "all_day": false,
+  "timezone": "America/Mexico_City",
+  "venue": "Zinco Jazz Club",
+  "address": "Calle de Motolinia 20, Centro Histórico de la Ciudad de México, Centro, Cuauhtémoc, C.P. 06050 Ciudad de México, CDMX",
+  "neighborhood": "Centro Histórico",
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.zincojazz.com/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Zinco Jazz Club",
+  "recurring": false,
+  "sources": [
+   "web:zinco-jazz-club:135882f27a12"
+  ],
+  "source_links": [
+   {
+    "name": "Zinco Jazz Club",
+    "url": "https://www.zincojazz.com/"
+   }
+  ],
+  "source_excerpt": "Próximamente\nDom 6/12/2026MIKI YAMANAKA TRÍO FEAT. JIMMY MACBRIDE9PM - 9PM\nMié 9/12/2026ZINCO HOUSE BAND TOCA LA MÚSICA DE STEVIE WONDER9PM - 9PM\nJue 10/12/2026LOS SEÑORES BLUES BAND9PM - 9PM\nVie 11/12/2026ADRIEN BRANDEIS TRÍO9PM - 9PM\nSáb 12/12/2026WAYNE TUCKER TRÍO9PM - 9PM\nMié 16/12/2026MAC MILLER TRIBUTO POR YANKO TÉLLEZ Y LA ZINCO HOUSE BAND9PM - 9PM",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Tributo temático en un club con buena programación; recomendado para fans de versiones en vivo de artistas contemporáneos."
+ },
+ {
+  "title": "BAYONNE — Debut en CDMX (+18)",
+  "description": "Concierto — debut de Bayonne en Ciudad de México en Bajo Circuito Multiforo Urbano.",
+  "starts_at": "2026-12-12T00:00:00-06:00",
+  "ends_at": null,
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "Bajo Circuito Multiforo Urbano",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://bajocircuito.com/",
+  "category": "Music",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "Bajo Circuito",
+  "recurring": false,
+  "sources": [
+   "web:bajo-circuito:e196f6e1a675"
+  ],
+  "source_links": [
+   {
+    "name": "Bajo Circuito",
+    "url": "https://bajocircuito.com/"
+   }
+  ],
+  "source_excerpt": "PRÓXIMOS EVENTOS\n- BAYONNE — Debut en CDMX (+18)sáb 12 de dicBajo Circuito Multiforo Urbano\n- LA POSADA AVENTURERAdom 13 de dicBajo Circuito Multiforo Urbano\n- POSADA STELLARsáb 19 de dicBajo Circuito Multiforo Urbano",
+  "image_url": null,
+  "confidence": 0.6,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": false,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Debut en CDMX de un proyecto electrónico/indie en un foro conocido; interesante para público de música alternativa, aunque la ficha no incluye hora ni precios."
+ },
+ {
+  "title": "carlos amorales: anteparaíso",
+  "description": "Exposición en kurimanzutto, Ciudad de México.",
+  "starts_at": "2026-11-05T00:00:00-06:00",
+  "ends_at": "2026-12-16T23:59:59-06:00",
+  "all_day": true,
+  "timezone": "America/Mexico_City",
+  "venue": "kurimanzutto | mexico city",
+  "address": null,
+  "neighborhood": null,
+  "price_text": null,
+  "price_min": null,
+  "currency": null,
+  "url": "https://www.kurimanzutto.com/exhibitions",
+  "category": "Art & Exhibitions",
+  "category_alt": null,
+  "family_friendly": false,
+  "umbrella": null,
+  "organizer": "kurimanzutto",
+  "recurring": false,
+  "sources": [
+   "web:kurimanzutto:b26e9f8405a8",
+   "web:kurimanzutto:18aafe62e901"
+  ],
+  "source_links": [
+   {
+    "name": "kurimanzutto",
+    "url": "https://www.kurimanzutto.com/exhibitions"
+   }
+  ],
+  "source_excerpt": "carlos amorales: anteparaíso\nkurimanzutto | mexico city\nnovember 5 – december 16, 2026\nPasadas\nVer todas\nMexico\nNew York\nOffsite",
+  "image_url": null,
+  "confidence": 0.9,
+  "signals": {
+   "credible_organizer": true,
+   "one_off": true,
+   "scarcity": false,
+   "corroborated": true,
+   "low_friction": false,
+   "umbrella_anchor": false,
+   "recurring_weekly": false,
+   "tourist_trap": false,
+   "sold_out_or_private": false,
+   "vague": false
+  },
+  "highlight_why": "Exposición en una galería de referencia en CDMX con fechas claras; relevante para quienes siguen la escena contemporánea."
+ }
+]

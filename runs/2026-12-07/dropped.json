@@ -1,0 +1,135 @@
+[
+ {
+  "title": "Anahuacalli Sinfónico",
+  "starts_at": "2026-12-10T18:30:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "anahuacalli-concierto-explanada-sinfonico|2026-12-10"
+ },
+ {
+  "title": "AMANTES DE LO AJENO (I LOVE BOOSTERS) — Estreno",
+  "starts_at": "2026-12-08T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "ajeno-amantes-funcion-lo-preestreno|2026-12-08"
+ },
+ {
+  "title": "Mario Bautista — Candlelight Original Sessions (función 19:00)",
+  "starts_at": "2026-12-07T19:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "bautista-candlelight-mario-original-sessions|2026-12-07"
+ },
+ {
+  "title": "En el taller del filósofo - Georges Didi-Huberman",
+  "starts_at": "2026-10-29T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-03",
+  "key": "exposicion-filosofo-taller|2026-10-30"
+ },
+ {
+  "title": "Presenta el MUAC exposición de Olivier Marboeuf",
+  "starts_at": "2026-11-10T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-16",
+  "key": "exposicion-marboeuf-muac-olivier-presenta|2026-11-10"
+ },
+ {
+  "title": "Universidad de México 475 + de concebir futuros",
+  "starts_at": "2026-10-07T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-16",
+  "key": "475-concebir-futuros-universidad|2026-10-07"
+ },
+ {
+  "title": "MINI DOMINGO: TELARAÑAS DE PÍXEL",
+  "starts_at": "2026-12-13T13:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "domingo-mini-pixel-telaranas|2026-12-13"
+ },
+ {
+  "title": "Bruno Mars: The Romantic Tour",
+  "starts_at": "2026-12-07T20:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-23",
+  "key": "adicional-bruno-fecha-mars-romantic-tour|2026-12-07"
+ },
+ {
+  "title": "Gorillaz: The Mountain Tour",
+  "starts_at": "2026-12-11T20:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "gorillaz-mountain-tour|2026-12-11"
+ },
+ {
+  "title": "Ed Sheeran: Loop Tour",
+  "starts_at": "2026-12-11T20:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "11-diciembre-ed-loop-sheeran-tour|2026-12-11"
+ },
+ {
+  "title": "Lágrimas de agua dulce",
+  "starts_at": "2026-11-07T13:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-10",
+  "key": "agua-dulce-lagrimas|2026-11-07"
+ },
+ {
+  "title": "Algodón de azúcar",
+  "starts_at": "2026-11-09T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-03",
+  "key": "algodon-azucar-obra-teatro|2026-11-09"
+ },
+ {
+  "title": "Nunca he estado en Dublín",
+  "starts_at": "2026-11-28T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-16",
+  "key": "dublin-estado-he-nunca|2026-11-28"
+ },
+ {
+  "title": "Duelo de brujos o de cómo un día pierdes la creatividad",
+  "starts_at": "2026-10-31T00:00:00-05:00",
+  "reason": "seen_in",
+  "run": "2026-11-10",
+  "key": "brujos-como-creatividad-dia-duelo-pierdes|2026-10-31"
+ },
+ {
+  "title": "Las dos Cassandras",
+  "starts_at": "2026-11-16T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-10",
+  "key": "cassandras-dos|2026-11-16"
+ },
+ {
+  "title": "AGOSTO. CONDADO DE OSAGE",
+  "starts_at": "2026-11-28T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-16",
+  "key": "agosto-condado-osage|2026-11-28"
+ },
+ {
+  "title": "ZINCO HOUSE BAND TOCA LA MÚSICA DE STEVIE WONDER",
+  "starts_at": "2026-12-09T21:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "band-house-musica-stevie-toca-wonder|2026-12-09"
+ },
+ {
+  "title": "BAYONNE — Debut en CDMX (+18)",
+  "starts_at": "2026-12-12T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-11-30",
+  "key": "bayonne-debut|2026-12-12"
+ },
+ {
+  "title": "carlos amorales: anteparaíso",
+  "starts_at": "2026-11-05T00:00:00-06:00",
+  "reason": "seen_in",
+  "run": "2026-10-28-dia-de-muertos",
+  "key": "amorales-anteparaiso-carlos-kurimanzutto|2026-11-05"
+ }
+]

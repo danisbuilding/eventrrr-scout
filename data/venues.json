@@ -224,6 +224,21 @@
   "lat": 19.416109799999997,
   "lng": -99.17932929999999
  },
+ "bar oriente": {
+  "query": "Bar Oriente",
+  "looked_up_at": "2026-12-07T14:19:20+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJO43kgDf_0YUR5No3Z0nOWYs",
+  "name": "Bar Oriente",
+  "address": "Durango 181, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX",
+  "primary_type": "association_or_organization",
+  "rating": 4,
+  "reviews": 2059,
+  "maps_url": "https://maps.google.com/?cid=10041283658858879716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.420160499999998,
+  "lng": -99.1653111
+ },
  "barba azul cabaret": {
   "query": "Barba Azul Cabaret",
   "looked_up_at": "2026-11-16T12:06:34+00:00",
@@ -313,6 +328,36 @@
   "maps_url": "https://maps.google.com/?cid=13355188075366003462&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.3557625,
   "lng": -99.1399477
+ },
+ "cancha de tenis del complejo cultural los pinos": {
+  "query": "Cancha de tenis del Complejo Cultural Los Pinos",
+  "looked_up_at": "2026-12-07T14:19:17+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJUZZ6YOIB0oURLwOyV_btseg",
+  "name": "Complejo Cultural Los Pinos",
+  "address": "Calz. del Rey S/N, Bosque de Chapultepec I Secc, Miguel Hidalgo, 11580 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.4,
+  "reviews": 26193,
+  "maps_url": "https://maps.google.com/?cid=16767444529966089007&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.415590899999998,
+  "lng": -99.19128189999999
+ },
+ "cancha de tenis, complejo cultural los pinos": {
+  "query": "Cancha de tenis, Complejo Cultural Los Pinos",
+  "looked_up_at": "2026-12-07T14:19:17+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJUZZ6YOIB0oURLwOyV_btseg",
+  "name": "Complejo Cultural Los Pinos",
+  "address": "Calz. del Rey S/N, Bosque de Chapultepec I Secc, Miguel Hidalgo, 11580 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.4,
+  "reviews": 26193,
+  "maps_url": "https://maps.google.com/?cid=16767444529966089007&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.415590899999998,
+  "lng": -99.19128189999999
  },
  "capilla gotica del instituto cultural helenico": {
   "query": "Capilla Gótica del Instituto Cultural Helénico",
@@ -449,6 +494,21 @@
   "lat": 19.4047575,
   "lng": -99.1732052
  },
+ "castillo de chapultepec": {
+  "query": "Castillo de Chapultepec",
+  "looked_up_at": "2026-12-07T14:19:18+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJI4_tR83-0YURMouBJIUA4KY",
+  "name": "Museo Nacional de Historia Castillo de Chapultepec",
+  "address": "Av. Heroico Colegio Militar 172, Bosque de Chapultepec I Secc, Miguel Hidalgo, 11580 Ciudad de México, CDMX",
+  "primary_type": "castle",
+  "rating": 4.8,
+  "reviews": 90022,
+  "maps_url": "https://maps.google.com/?cid=12024611576922344242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4204397,
+  "lng": -99.181935
+ },
  "catedral metropolitana": {
   "query": "Catedral Metropolitana",
   "looked_up_at": "2026-11-30T14:27:14+00:00",
@@ -463,6 +523,36 @@
   "maps_url": "https://maps.google.com/?cid=10470655760320782119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.4343942,
   "lng": -99.13308239999999
+ },
+ "ccu tlatelolco, memorial del 68": {
+  "query": "CCU Tlatelolco, Memorial del 68",
+  "looked_up_at": "2026-12-07T14:19:19+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJW4iMiST50YURCfHJBjK_4tE",
+  "name": "Centro Cultural Universitario Tlatelolco",
+  "address": "Av. Ricardo Flores Magón 1, Tlatelolco, Cuauhtémoc, 06900 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.6,
+  "reviews": 6690,
+  "maps_url": "https://maps.google.com/?cid=15123860720246714633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.450115699999998,
+  "lng": -99.13729409999999
+ },
+ "ccu tlatelolco, salon benito juarez": {
+  "query": "CCU Tlatelolco, Salón Benito Juárez",
+  "looked_up_at": "2026-12-07T14:19:17+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJW4iMiST50YURCfHJBjK_4tE",
+  "name": "Centro Cultural Universitario Tlatelolco",
+  "address": "Av. Ricardo Flores Magón 1, Tlatelolco, Cuauhtémoc, 06900 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.6,
+  "reviews": 6690,
+  "maps_url": "https://maps.google.com/?cid=15123860720246714633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.450115699999998,
+  "lng": -99.13729409999999
  },
  "ccu, sala jose revueltas": {
   "query": "CCU, Sala José Revueltas",
@@ -658,6 +748,21 @@
   "maps_url": "https://maps.google.com/?cid=5545856657348915304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.43686,
   "lng": -99.1464122
+ },
+ "centro cultural la piramide": {
+  "query": "Centro Cultural La Pirámide",
+  "looked_up_at": "2026-12-07T14:19:20+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJJVnQfdUB0oURW6iMAS9rcfU",
+  "name": "Centro Cultural La Pirámide",
+  "address": "Cerrada Pirámide esquina Calle Veinticuatro S/N, C. Pirámide, San Pedro de los Pinos, Benito Juárez, 03800 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.4,
+  "reviews": 1224,
+  "maps_url": "https://maps.google.com/?cid=17686035061294278747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.385706499999998,
+  "lng": -99.1899115
  },
  "centro cultural los pinos": {
   "query": "Centro Cultural Los Pinos",
@@ -1184,6 +1289,21 @@
   "lat": 19.3048815,
   "lng": -99.24157609999999
  },
+ "explanada de la espiga, centro cultural universitario": {
+  "query": "Explanada de la Espiga, Centro Cultural Universitario",
+  "looked_up_at": "2026-12-07T14:19:18+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJCQZ8QwsAzoUR48VBV9SeqPM",
+  "name": "“La Espiga” de Rufino Tamayo",
+  "address": "C.U., Coyoacán, 04510 Ciudad de México, CDMX",
+  "primary_type": "sculpture",
+  "rating": 4.8,
+  "reviews": 71,
+  "maps_url": "https://maps.google.com/?cid=17557457782138062307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.314082199999998,
+  "lng": -99.18520869999999
+ },
  "explanada del centro cultural universitario, unam": {
   "query": "Explanada del Centro Cultural Universitario, UNAM",
   "looked_up_at": "2026-11-10T19:53:04+00:00",
@@ -1319,6 +1439,21 @@
   "lat": 19.4150123,
   "lng": -99.1790091
  },
+ "foro a poco no": {
+  "query": "Foro A poco No",
+  "looked_up_at": "2026-12-07T14:19:20+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJL-5wsy350YURfC9zWq-KwdU",
+  "name": "Foro A Poco No, Teatro Cabaret",
+  "address": "República de Cuba 49, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06010 Ciudad de México, CDMX",
+  "primary_type": "performing_arts_theater",
+  "rating": 4.5,
+  "reviews": 514,
+  "maps_url": "https://maps.google.com/?cid=15402744686325215100&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4372824,
+  "lng": -99.1371494
+ },
  "foro alicia": {
   "query": "Foro Alicia",
   "looked_up_at": "2026-11-23T13:41:54+00:00",
@@ -1363,6 +1498,21 @@
   "maps_url": "https://maps.google.com/?cid=11433448697409856819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.4419932,
   "lng": -99.15671789999999
+ },
+ "foro del tejedor": {
+  "query": "Foro del Tejedor",
+  "looked_up_at": "2026-12-07T14:19:18+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJT8y5-jr_0YURtrVsB7WvLA4",
+  "name": "Foro Del Tejedor",
+  "address": "Av. Álvaro Obregón 86, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX",
+  "primary_type": "concert_hall",
+  "rating": 4.7,
+  "reviews": 2197,
+  "maps_url": "https://maps.google.com/?cid=1021384407554766262&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4181928,
+  "lng": -99.1587485
  },
  "foro indie rocks": {
   "query": "Foro Indie Rocks",
@@ -2789,6 +2939,21 @@
   "lat": 19.302957,
   "lng": -99.1785956
  },
+ "salon adolfo lopez mateos, complejo cultural los pinos": {
+  "query": "Salón Adolfo López Mateos, Complejo Cultural Los Pinos",
+  "looked_up_at": "2026-12-07T14:19:21+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJUZZ6YOIB0oURLwOyV_btseg",
+  "name": "Complejo Cultural Los Pinos",
+  "address": "Calz. del Rey S/N, Bosque de Chapultepec I Secc, Miguel Hidalgo, 11580 Ciudad de México, CDMX",
+  "primary_type": "cultural_center",
+  "rating": 4.4,
+  "reviews": 26193,
+  "maps_url": "https://maps.google.com/?cid=16767444529966089007&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.415590899999998,
+  "lng": -99.19128189999999
+ },
  "salon de cabildos": {
   "query": "Salón de Cabildos",
   "looked_up_at": "2026-11-10T19:53:00+00:00",
@@ -2908,6 +3073,21 @@
   "maps_url": "https://maps.google.com/?cid=10401302635267833774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.414694900000004,
   "lng": -99.1919029
+ },
+ "symphonie club": {
+  "query": "Symphonie Club",
+  "looked_up_at": "2026-12-07T14:19:19+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJv86VaQj_0YURl5M_9s-_bgs",
+  "name": "Symphonie Music Establishment",
+  "address": "Av. Álvaro Obregón 168, Roma Nte., Cuauhtémoc, 06700 Ciudad de México, CDMX",
+  "primary_type": "association_or_organization",
+  "rating": 3.3,
+  "reviews": 27,
+  "maps_url": "https://maps.google.com/?cid=823806681765876631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4175778,
+  "lng": -99.1622398
  },
  "teatro benito juarez": {
   "query": "Teatro Benito Juárez",
@@ -3044,6 +3224,51 @@
   "lat": 19.4176491,
   "lng": -99.1619405
  },
+ "un.club.bonito": {
+  "query": "un.club.bonito",
+  "looked_up_at": "2026-12-07T14:19:21+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ0SrZ-zH_0YUR2SDRZXtYqqU",
+  "name": "un club bonito",
+  "address": "Av. Nuevo León 89, Cuauhtémoc, 06100 Cuauhtémoc, CDMX",
+  "primary_type": "night_club",
+  "rating": 4,
+  "reviews": 131,
+  "maps_url": "https://maps.google.com/?cid=11937451049311346905&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4121334,
+  "lng": -99.1722721
+ },
+ "utopia elena poniatowska amor": {
+  "query": "UTOPÍA Elena Poniatowska Amor",
+  "looked_up_at": "2026-12-07T14:19:21+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJS-rMcAD_0YUROBEN-Mp6Dms",
+  "name": "UTOPÍA Elena Poniatowska Amor",
+  "address": "Av Miguel Hidalgo 128, San Lucas, Coyoacán, 04100 Ciudad de México, CDMX",
+  "primary_type": "park",
+  "rating": 4.6,
+  "reviews": 171,
+  "maps_url": "https://maps.google.com/?cid=7714238223895826744&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.3506111,
+  "lng": -99.1556861
+ },
+ "utopia la soberana": {
+  "query": "UTOPÍA La Soberana",
+  "looked_up_at": "2026-12-07T14:19:19+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJ2Wp5bwD70YURFCYT3GC3qxM",
+  "name": "UTOPÍA LA SOBERANA",
+  "address": "Deportivo los Galeana, Gustavo A. Madero, 07910 Ciudad de México, CDMX",
+  "primary_type": "community_center",
+  "rating": 4.5,
+  "reviews": 22,
+  "maps_url": "https://maps.google.com/?cid=1417428134375138836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.4728966,
+  "lng": -99.075222
+ },
  "utopia mexico tenochtitlan": {
   "query": "Utopía México Tenochtitlan",
   "looked_up_at": "2026-11-16T12:06:34+00:00",
@@ -3130,6 +3355,21 @@
   "primary_type": "tourist_attraction",
   "rating": 4.7,
   "reviews": 410,
+  "maps_url": "https://maps.google.com/?cid=14331567716897426383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "lat": 19.433400499999998,
+  "lng": -99.13325329999999
+ },
+ "zocalo de la cdmx": {
+  "query": "Zócalo de la CDMX",
+  "looked_up_at": "2026-12-07T14:19:21+00:00",
+  "status": 200,
+  "matched": true,
+  "place_id": "ChIJQVH_XgD_0YURz4sgGOj048Y",
+  "name": "Zócalo",
+  "address": "Pl. de la Constitución 463-803, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06060 Ciudad de México, CDMX",
+  "primary_type": "tourist_attraction",
+  "rating": 4.7,
+  "reviews": 454,
   "maps_url": "https://maps.google.com/?cid=14331567716897426383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "lat": 19.433400499999998,
   "lng": -99.13325329999999
